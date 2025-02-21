@@ -1,7 +1,13 @@
 Welkom op de Algoritmekader Wiki.
 Hier vind je instructies over de werking van het Algoritmekader.
 
-- [Over het Algoritmekader]()
+- [Over het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader):
+
+  - [Doel](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#doel)
+  - [Gebruikte tools/software](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#gebruikte-toolssoftware)
+  - [Bestandsindeling](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#bestandsindeling)
+  - [Nieuwe versies / releases](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#nieuwe-versies--releases)
+
 - Onderdelen van het Algoritmekader:
 
   - Vereisten
