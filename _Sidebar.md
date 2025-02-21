@@ -1,4 +1,9 @@
 Welkom op de Algoritmekader Wiki.
 Hier vind je instructies over de werking van het Algoritmekader.
 
-[Maatregelen](https://github.com/MinBZK/Algoritmekader/wiki/Maatregelen)
+- [Over het Algoritmekader]()
+- Verschillende onderdelen van het Algoritmekader:
+
+  - Vereisten
+  - [Maatregelen](https://github.com/MinBZK/Algoritmekader/wiki/Maatregelen)
+  - Hulpmiddelen
