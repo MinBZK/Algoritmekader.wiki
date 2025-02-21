@@ -5,7 +5,7 @@ Hier vind je instructies over de werking van het Algoritmekader.
 - Onderdelen van het Algoritmekader:
 
   - Vereisten
-  - [Maatregelen](https://github.com/MinBZK/Algoritmekader/wiki/Maatregelen)
+  - Maatregelen
   - Hulpmiddelen
   - Levenscyclus
   - Rollen
