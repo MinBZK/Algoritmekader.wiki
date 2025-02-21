@@ -9,3 +9,5 @@ Hier vind je instructies over de werking van het Algoritmekader.
   - Hulpmiddelen
   - Levenscyclus
   - Rollen
+  - Onderwerpen
+  - Woordenlijst
