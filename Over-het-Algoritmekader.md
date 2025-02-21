@@ -22,3 +22,5 @@ De gebruikte versienummers van de verschillende softwarepackages zijn te vinden 
 # Nieuwe versies / releases
 
 ## Hoe maak je een nieuwe release?
+
+# Backlog / openstaande vragen en suggesties
