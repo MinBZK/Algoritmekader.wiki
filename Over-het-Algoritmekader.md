@@ -19,6 +19,6 @@ De gebruikte versienummers van de verschillende softwarepackages zijn te vinden 
 
 
 
-# Releases
+# Nieuwe versies / releases
 
 ## Hoe maak je een nieuwe release?
