@@ -1,3 +1,10 @@
-1. Template voor een maatregel
-2. Maatregelen aanpassen
-3. Maatregelen toevoegen
+# Maatregel
+
+Maatregelen worden opgeslagen in de map [`docs/voldoen-aan-wetten-en-regels/maatregelen/`](https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/maatregelen).
+
+
+## Template maatregelen
+
+## Maatregelen aanpassen
+
+## Maatregelen toevoegen
