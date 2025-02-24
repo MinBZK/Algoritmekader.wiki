@@ -1,3 +1,7 @@
+Deze pagina beschrijft de belangrijkste onderdelen waaruit het Algoritmekader is opgebouwd. Elk van deze onderdelen vervult een specifieke functie binnen het Algoritmekader en draagt daardoor bij aan een verantwoorde ontwikkeling en inzet van algoritmes binnen de Nederlandse overheid. Samen vormen ze een samenhangend geheel dat overheidsinstanties helpt bij het implementeren en inkopen van algoritmes die voldoen aan wettelijke, ethische en maatschappelijke standaarden.
+
+<!-- Voor verschillende onderdelen van het Algoritmekader, zoals _vereisten_, _maatregelen_ en _hulpmiddelen_, zijn ook formats beschikbaar die beschrijven waaruit een dergelijke pagina bestaat. Deze _formats_ staan in de _stijlgids_, een bijlage van het _'Redactiestatuut Algoritmekader'_. -->
+
 # Vereisten
 _Vereisten_ vormen de fundamentele eisen waaraan algoritmes binnen de Nederlandse overheid moeten voldoen. Ze vertegenwoordigen de minimale standaarden voor verantwoorde algoritmische toepassingen en zijn direct afgeleid uit wetten, regelgeving en beleidskaders. Vereisten zijn niet-onderhandelbaar en moeten worden nageleefd door alle overheidsinstanties die algoritmes ontwikkelen of implementeren. De vereisten bieden een duidelijk referentiepunt om te bepalen of een algoritme voldoet aan de gestelde normen.
 
