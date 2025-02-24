@@ -19,5 +19,5 @@ Hier vind je instructies over de werking van het Algoritmekader.
   - Onderwerpen
   - Woordenlijst
 
-- Aanpassen van het Algoritmekader:
+- [Aanpassen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader):
 
