@@ -25,7 +25,12 @@ _Rollen_ definiëren de verantwoordelijkheden en taken van verschillende belangh
 _Onderwerpen_ vertegenwoordigen de belangrijkste aandachtsgebieden waarop het Algoritmekader zich richt, zoals transparantie, non-discriminatie, privacy en gegevensbescherming. Elk onderwerp omvat een reeks gerelateerde vereisten, maatregelen en hulpmiddelen die gerelateerd zijn aan dat specifieke aspect van verantwoorde algoritmes. De onderwerpen zijn afgeleid uit wettelijke frameworks, ethische principes en maatschappelijke verwachtingen ten aanzien van overheidstoepassingen van algoritmes. Ze bieden een structuur waarbinnen specifieke kwesties kunnen worden geadresseerd en beoordeeld.
 
 # Basiskennis algoritmes en AI
-uitleg
+
+## Soorten algoritmes
+
+## Risico van AI-systemen
+
+## Impact van algoritmes
 
 ## Woordenlijst
 De _woordenlijst_ biedt een verzameling definities van (technische) termen, concepten en jargon die in het Algoritmekader worden gebruikt. Het zorgt voor een gemeenschappelijk begrip en consistente interpretatie van terminologie door gebruikers van het Algoritmekader. De definities zijn zorgvuldig opgesteld om zowel technische nauwkeurigheid als toegankelijkheid voor niet-technische lezers te waarborgen.
