@@ -9,7 +9,7 @@ Hier vind je instructies over de werking van het Algoritmekader.
   - [Nieuwe versies / releases](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#nieuwe-versies--releases)
   - [Backlog / openstaande vragen en suggesties](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#backlog--openstaande-vragen-en-suggesties)
 
-- Onderdelen van het Algoritmekader:
+- [Onderdelen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader):
 
   - Vereisten
   - Maatregelen
@@ -18,3 +18,6 @@ Hier vind je instructies over de werking van het Algoritmekader.
   - Rollen
   - Onderwerpen
   - Woordenlijst
+
+- Aanpassen van het Algoritmekader:
+
