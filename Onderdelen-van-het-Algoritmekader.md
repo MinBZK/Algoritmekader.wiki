@@ -14,13 +14,18 @@ _Hulpmiddelen_ zijn impact assessments, templates, toetsinsgskaders en andere re
 Hulpmiddelen kunnen variëren van eenvoudige documentatiesjablonen tot bestaande toetsingskaders en technische standaarden voor het ontwikkelen van algoritmes. Ze weerspiegelen de nieuwste inzichten en best practices die andere (overheids)organisaties al gebruiken.
 
 # Levenscyclus
+De _levenscyclus_ verwijst naar de verschillende fases die een algoritmeproject doorloopt, van initiële probleemanalyse tot het (eventueel) uitfaseren (de levenscyclus begint met een fase 0: organisatieverantwoordelijkheden, wat adviezen omvat die gaan over de organisatie, voorafgaand aan een specifiek algoritmeproject). Voor elke fase zijn er specifieke vereisten en maatregelen gedefinieerd die relevant zijn voor de uitdagingen en risico's die in die specifieke fase kunnen optreden. De levenscyclus-benadering zorgt voor een continue aandacht voor verantwoordelijkheid gedurende een traject van algoritmeontwikkeling of -inkoop.
 
+De vereisten, maatregelen en hulpmiddelen zijn steeds gekoppeld aan één of meerdere fases uit de levenscyclus.
 
 # Rollen
-
+_Rollen_ definiëren de verantwoordelijkheden en taken van verschillende belanghebbenden betrokken bij het ontwikkelen, implementeren en beheren van algoritmes binnen overheidsorganisaties. Het Algoritmekader identificeert sleutelrollen zoals de ontwikkelaar, de jurist, beleid en advies en de projectleider. De vereisten, maatregelen en hulpmiddelen worden gekoppeld aan de verschillende rollen.
 
 # Onderwerpen
+_Onderwerpen_ vertegenwoordigen de belangrijkste aandachtsgebieden waarop het Algoritmekader zich richt, zoals transparantie, non-discriminatie, privacy en gegevensbescherming. Elk onderwerp omvat een reeks gerelateerde vereisten, maatregelen en hulpmiddelen die gerelateerd zijn aan dat specifieke aspect van verantwoorde algoritmes. De onderwerpen zijn afgeleid uit wettelijke frameworks, ethische principes en maatschappelijke verwachtingen ten aanzien van overheidstoepassingen van algoritmes. Ze bieden een structuur waarbinnen specifieke kwesties kunnen worden geadresseerd en beoordeeld.
 
+# Basiskennis algoritmes en AI
+uitleg
 
-# Woordenlijst
-
+## Woordenlijst
+De _woordenlijst_ biedt een verzameling definities van (technische) termen, concepten en jargon die in het Algoritmekader worden gebruikt. Het zorgt voor een gemeenschappelijk begrip en consistente interpretatie van terminologie door gebruikers van het Algoritmekader. De definities zijn zorgvuldig opgesteld om zowel technische nauwkeurigheid als toegankelijkheid voor niet-technische lezers te waarborgen.
