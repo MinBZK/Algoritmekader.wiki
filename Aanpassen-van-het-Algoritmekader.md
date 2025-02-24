@@ -1,0 +1,1 @@
+Hier komt uitleg over hoe je iets in het Algoritmekader kunt aanpassen.
