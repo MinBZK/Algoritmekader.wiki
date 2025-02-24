@@ -13,7 +13,7 @@ De gebruikte versienummers van de verschillende softwarepackages zijn te vinden 
 > Let op dat de versie van Material for mkdocs in sync loopt met de versie van insiders. Controleer daarom bij updaten van de versie van material for mkdocs ook altijd de versie van [insiders op de MinBZK repo](https://github.com/MinBZK/mkdocs-material-insiders) en update deze eerst indien nodig. 
 
 # Bestandsindeling
-- In de [`docs`](https://github.com/MinBZK/Algoritmekader/tree/main/docs) map vind je alle bestanden die gepubliceerd worden op het Algoritmekader. Dit is de belangrijkste map waar alle inhoudelijke informatie te vinden is, zoals [vereisten](Onderdelen-van-het-Algoritmekader#vereisten), maatregelen en hulpmiddelen. 
+- In de [`docs`](https://github.com/MinBZK/Algoritmekader/tree/main/docs) map vind je alle bestanden die gepubliceerd worden op het Algoritmekader. Dit is de belangrijkste map waar alle inhoudelijke informatie te vinden is, zoals [vereisten](Onderdelen-van-het-Algoritmekader#vereisten), [maatregelen](Onderdelen-van-het-Algoritmekader#maatregelen) en [hulpmiddelen](Onderdelen-van-het-Algoritmekader#hulpmiddelen). 
 
 ![afbeelding](https://github.com/user-attachments/assets/b85ede4a-b9d4-4e95-8d9d-6c185c7c1bca)
 
