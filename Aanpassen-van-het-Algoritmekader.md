@@ -1,5 +1,4 @@
 Op deze pagina vind je een instructie die je kan volgen als je aanpassingen wilt maken aan het Algoritmekader. 
-Dit bestaat uit x stappen.
 
 > [!WARNING]  
 > Deze instructie gaat ervanuit dat je schrijfrechten hebt op het Algoritmekader. Vraag deze rechten aan, indien je deze nodig denkt te hebben of maak gebruik van een [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo). 
@@ -15,6 +14,7 @@ Voordat je gaat beginnen zijn er een paar dingen die handig zijn om te weten:
 2. Ga naar de [repository van het Algoritmekader](https://github.com/MinBZK/Algoritmekader).
 3. Maak een nieuwe **branch** aan. Dit is een kopie van het Algoritmekader, waarin je jouw aanpassingen kan doen. Geef de branch een logische naam. In dit voorbeeld is dat `release-v2.2/fix-typo`.
 De `main` branch is de hoofdversie van het Algoritmekader. In principe is dit de versie die online staat. 
+Indien je al een branch hebt aangemaakt, dan navigeer je op dezelfde wijze naar jouw branch. 
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/40448dab-28af-4a43-94d9-7220cf83f791" width=50% height=50%>
@@ -23,8 +23,37 @@ De `main` branch is de hoofdversie van het Algoritmekader. In principe is dit de
 4. Navigeer vervolgens naar het bestand dat je wilt aanpassen. 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ffc17853-b53a-4751-9582-dd0685e9fdfd" width=50% height=50%>
+<img src="https://github.com/user-attachments/assets/ffc17853-b53a-4751-9582-dd0685e9fdfd" width=50% height=75%>
 </p>
 
-5. 
+5. Klik rechtsboven op het potloodicoontje: <img width="70" alt="afbeelding" src="https://github.com/user-attachments/assets/2b58f5c2-38ca-4289-8d09-e96e2f73ffd7" />
+Je komt nu in de `edit-mode` van het betreffende bestand. Hier kan je een wijziging doen in de tekst. 
+
+6. Als je klaar bent met je wijziging klik je op `commit changes` rechtsbovenin. 
+
+- Geef bij de `commit message` een duidelijke omschrijving mee van je aanpassing. 
+- Indien je meer wijzigingen in 1x wilt doen, kan je dit op dezelfde manier doen in dezelfde branch. 
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/48229ff0-7d65-4716-8e6d-980adaba220d" width=50% height=75%>
+</p>
+
+7. Als je klaar bent met je wijzigingen is het tijd voor een review van een collega. Dit doe je door een [`pull-request`](https://github.com/MinBZK/Algoritmekader/pulls) aan te maken. Een `pull-request` is een voorstel om een set van wijzigingen uit een `branch` samen te voegen met een andere `branch`. In ons geval wil je altijd jouw wijzigingen uit je eigen branch (in het voorbeeld `release-v2.2/fix-typo`) samenvoegen met de `main` branch. Dan worden jouw wijzigingen ook doorgevoerd in de `main` branch. 
+
+- klik op `Code` linksboven om terug te gaan naar alle bestanden in jouw branch.
+- bovenin verschijnt nu een tekstblok waarin staat aangeveven wanneer de laatste wijzigingen in jouw branch zijn gemaakt. Klik hier op de knop `Compare & pull-request` om een `pull-request` aan te maken. 
+- Geef jouw voorstel een titel en geef een duidelijke beschrijving van de aanpassingen die je hebt gedaan. 
+- Klik op `Create pull-request` of `Create draft pull request`. Draft pull request betekent dat het nog in concept is. Dit geeft dus aan dat je nog bezig bent met jouw wijzigingen.
+
+8. **Bekijk de wijzigingen die je hebt gedaan.**
+Nadat je een pull-request hebt aangemaakt, kan je zelf nog controleren of de wijzigingen die je hebt gedaan kloppen. Dit kan op twee manieren:
+- Nadat je een pull-request hebt aangemaakt, wordt er automatisch een tijdelijke preview van de website met jouw wijzigingen erin aangemaakt. Dit is een tijdelijke link, die het mogelijk maakt dat je kan zien hoe jouw wijzigingen er straks uit zien op de website. Je kan deze link vinden in de pagina van de pull-request door onderstaand 'bericht' (herkenbaar door de raket 🚀) :
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/d7379cc8-6c56-4833-aad0-3d9d5f3fc6e9" width=50% height=75%>
+</p>
+
+- Een andere optie is om alleen de wijzigingen die je hebt gedaan te bekijken. 
+
+
 
