@@ -135,7 +135,12 @@ Als je opmerkingen of suggesties hebt op de tekst, kan je dit doorgeven via de p
 Er zijn nu een paar opties:
 
 - **comment**: algemene feedback, zonder dat je er een oordeel over geeft.
-- **approve changes**: hiermee geef je aan dat je akkoord bent met de voorgestelde wijzigingen.  
+- **approve changes**: hiermee geef je aan dat je akkoord bent met de voorgestelde wijzigingen. 
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/74c2ead2-80ee-4312-840c-cfa9db1a377a" width=75% height=75%>
+</p>
+ 
 - **suggest changes**: hiermee geef je aan dat je vindt dat er nog wijzigingen plaats moeten vinden voordat je dit goedkeurt. 
 
 <p align="center">
@@ -143,11 +148,18 @@ Er zijn nu een paar opties:
 </p>
 
 Vervolgens moet degene die de pull-request heeft aangemaakt kijken naar jouw suggesties. Je kan suggesties gelijk 'comitten'. 
-Uiteindelijk moet er een `approve` zijn van een andere collega. 
+Uiteindelijk moet er een `approve` zijn van een andere collega voordat de wijzgingen kunnen worden doorgevoerd. 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/74c2ead2-80ee-4312-840c-cfa9db1a377a" width=75% height=75%>
+<img src="https://github.com/user-attachments/assets/7e58fe1d-79b4-4fa1-a056-d6c9abb237c5" width=75% height=75%>
 </p>
 
+### Stap 5: Merge de pull-request
+Na een approve van een collega kan de wijziging worden gemergd met de `main` branch. 
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/71ac04e5-7192-46bb-9581-e65a957ad4b8" width=75% height=75%>
+</p>
+
+Verwijder na het mergen de desbetreffende branch. 
 
