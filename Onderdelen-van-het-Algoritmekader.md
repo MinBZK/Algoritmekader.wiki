@@ -15,14 +15,27 @@ Aan wélke vereisten een organisatie moet voldoen, is afhankelijk van je situati
 De vereisten vind je in de GitHub repository in de map [docs/voldoen-aan-wetten-en-regels/vereisten/](https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/). Meer informatie over de bestandsindeling [lees je hier](Over-het-Algoritmekader#bestandsindeling).
 
 
-## Onderdelen van een Vereiste
+## Onderdelen van een Vereiste (voor de bezoeker)
+In het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Redactiestatuut), zie je de onderdelen die een Vereiste heeft wanneer een gebruiker van het Algoritmekader de vereiste bekijkt:
 
-Zoals je ook kunt zien in het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Redactiestatuut), heeft een Vereiste de volgende onderdelen:
+- Naam vereiste (De titel van de pagina)
+- Filters (Aan welke fases, rollen en onderwerpen is een vereiste gelinkt?)
+- Vereiste (De vereiste zelf: wat moet een organisatie doen?)
+- Toelichting (Meer uitleg over de wet of regel waar de vereiste over gaat)
+- Bronnen (Welke bronnen zijn gebruikt? Bij een vereiste zijn dit in elk geval links naar de relevante wet- of regelgeving)
+- Van toepassing op (Op welke combinatie van labels uit de AI-Verordening is deze vereiste van toepassing?)
+- Risico (Wat is het risico als deze vereiste niet wordt gevolgd?)
+- Maatregelen (Welke maatregelen horen bij deze vereiste?)
 
-### a
+[Bekijk de vereisten in het Algoritmekader](https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten) en kies een vereiste om eens te bekijken als voorbeeld.
 
-### b
+## Onderdelen van een Vereiste (voor degene die toevoegt of aanpast)
+Wanneer je een vereiste nieuw toevoegt of een bestaande vereiste aanpast, komen bovenstaande onderdelen terug in de broncode van een vereiste, maar niet exáct in dezelfde volgorde.
+Alle metadata van een vereiste, die ervoor zorgt dat de vereiste aan de juiste rol, fase, onderwerp en labels uit de AI-Verordening wordt gekoppeld, staat bijvoorbeeld bovenaan de broncode van een vereiste.
 
+De onderdelen die iemand moet toevoegen of aanpassen wanneer een vereiste wordt aangemaakt of aangepast, zijn:
+
+- 
 
 # Maatregelen
 _Maatregelen_ zijn concrete adviezen, met acties en procedures die overheidsinstanties kunnen implementeren om aan de vereisten van het Algoritmekader te voldoen. Ze bieden praktische handvatten voor het waarborgen van bijvoorbeeld transparantie, menselijke controle, duurzaamheid en andere belangrijke aspecten van verantwoorde algoritmes.
