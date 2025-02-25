@@ -33,7 +33,7 @@ In het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Reda
 Wanneer je een vereiste nieuw toevoegt of een bestaande vereiste aanpast, komen bovenstaande onderdelen terug in de broncode van een vereiste, maar niet exáct in dezelfde volgorde.
 Alle metadata van een vereiste, die ervoor zorgt dat de vereiste aan de juiste rol, fase, onderwerp en labels uit de AI-Verordening wordt gekoppeld, staat bijvoorbeeld bovenaan de broncode van een vereiste.
 
-Hieronder lees je de broncode van een vereiste. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een vereiste wordt toegevoegd of aangepast. De vereiste is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een vereiste in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit als uitgangspunt gebruiken bij het maken van een nieuwe vereiste. 
+Hieronder lees je de broncode van een vereiste. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een vereiste wordt toegevoegd of aangepast. De vereiste is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een vereiste in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuwe vereiste. 
 
 ~~~
 ---
@@ -125,6 +125,12 @@ Je kunt in de GitHub repository in de map <a href="https://github.com/MinBZK/Alg
 _Maatregelen_ zijn concrete adviezen, met acties en procedures die overheidsinstanties kunnen implementeren om aan de vereisten van het Algoritmekader te voldoen. Ze bieden praktische handvatten voor het waarborgen van bijvoorbeeld transparantie, menselijke controle, duurzaamheid en andere belangrijke aspecten van verantwoorde algoritmes.
 
 Maatregelen kunnen technisch, procedureel of organisatorisch van aard zijn en variëren in complexiteit en toepasbaarheid afhankelijk van het type algoritme en de organisatie of -gebruikscontext. Ze zijn ontworpen om flexibel te zijn, en aangepast te kunnen worden aan de specifieke behoeften en risico's van verschillende algoritmische toepassingen en verschillende organisaties.
+
+Hieronder lees je de broncode van een maatregel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een maatregel wordt toegevoegd of aangepast. De maatregel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een maatregel in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit  template als uitgangspunt gebruiken bij het maken van een nieuwe maatregel.
+
+~~~
+aaa
+~~~
 
 
 # Hulpmiddelen
