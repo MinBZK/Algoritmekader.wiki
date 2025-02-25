@@ -8,6 +8,22 @@ Voordat je gaat beginnen zijn er een paar dingen die handig zijn om te weten:
 
 - We werken met het vier-ogen-principe. Dat betekent dat je nooit zomaar een aanpassing kan doen, maar er altijd een review van een collega nodig is. Een collega moet jouw wijziging altijd goedkeuren.
 - Wijzigingen zijn niet gelijk zichtbaar op de [website](https://minbzk.github.io/Algoritmekader/). Deze worden pas zichtbaar nadat er een nieuwe release is aangemaakt.  
+- Github terminologie. Github maakt gebruik van een aantal termen, waarvan het handig is om te weten wat ze betekenen. 
+
+| term | uitleg |
+| --- | --- |
+| issue | een taak die uitgevoerd kan worden. Dit kan bijvoorbeeld een vraag zijn of het project of een suggestie voor het project |
+| commit | snapshot van het project op een bepaald moment | 
+| branch | nieuwe / aparte versie van het project, een kopie waarin je wijzigingen kan aanbrengen | 
+| pull-request | voorstel voor wijzigingen |
+| merge | samenvoegen van verschillende wijzigingen uit verschillende branches |
+| release | nieuwe versie van het project, met een versienummer |
+
+Hoe deze begrippen met elkaar samenhangen blijkt uit onderstaand figuur
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e077c7b0-b922-4060-bf37-c8dc1a9266cd" width=75% height=50%>
+</p>
 
 ## Stappenplan 
 ### Stap 1: maak een Github account 
