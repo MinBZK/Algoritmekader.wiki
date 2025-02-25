@@ -148,6 +148,7 @@ De vereisten, maatregelen en hulpmiddelen zijn steeds gekoppeld aan (één of me
 
 De levenscyclus bestaat uit de volgende fases. Dit zijn ook de codes die gebruikt kunnen worden wanneer je in de broncode van een vereiste, maatregel of hulpmiddel aangeeft aan welke _fases_ dat betreffende bestand gelinkt moet worden.
 
+~~~
 0. organisatieverantwoordelijkheden
 1. probleemanalyse
 2. ontwerp
@@ -157,7 +158,7 @@ De levenscyclus bestaat uit de volgende fases. Dit zijn ook de codes die gebruik
 6. implementatie
 7. monitoring-en-beheer
 8. uitfaseren
-
+~~~
 
 # Rollen
 _Rollen_ definiëren de verantwoordelijkheden en taken van verschillende belanghebbenden betrokken bij het ontwikkelen, implementeren en beheren van algoritmes binnen overheidsorganisaties. Het Algoritmekader identificeert sleutelrollen zoals de ontwikkelaar, de jurist, beleid en advies en de projectleider.
@@ -166,10 +167,12 @@ De vereisten, maatregelen en hulpmiddelen worden gekoppeld aan (één of meerder
 
 In het Algoritmekader bestaan de volgende 4 rollen. Dit zijn ook de codes die gebruikt kunnen worden wanneer je in de broncode van een vereiste, maatregel of hulpmiddel aangeeft aan welke _rollen_ dat betreffende bestand gelinkt moet worden.
 
+~~~
 - projectleider
 - jurist
 - ontwikkelaar
 - beleid-en-advies
+~~~
 
 # Onderwerpen
 _Onderwerpen_ vertegenwoordigen de belangrijkste aandachtsgebieden waarop het Algoritmekader zich richt, zoals transparantie, non-discriminatie, privacy en gegevensbescherming. Elk onderwerp omvat een reeks gerelateerde vereisten, maatregelen en hulpmiddelen die gerelateerd zijn aan dat specifieke aspect van verantwoorde algoritmes. De onderwerpen zijn afgeleid uit wettelijke frameworks, ethische principes en maatschappelijke verwachtingen ten aanzien van overheidstoepassingen van algoritmes. Ze bieden een structuur waarbinnen specifieke kwesties kunnen worden geadresseerd en beoordeeld.
@@ -178,6 +181,7 @@ De vereisten, maatregelen en hulpmiddelen worden gekoppeld aan (één of meerder
 
 In het Algoritmekader komen de volgende onderwerpen voor. Dit zijn ook de codes die gebruikt kunnen worden wanneer je in de broncode van een vereiste, maatregel of hulpmiddel aangeeft aan welke _onderwerpen_ dat betreffende bestand gelinkt moet worden.
 
+~~~
 - bias-en-non-discriminatie
 - data
 - duurzaamheid
@@ -188,6 +192,7 @@ In het Algoritmekader komen de volgende onderwerpen voor. Dit zijn ook de codes 
 - publieke-inkoop
 - technische-robuustheid-en-veiligheid
 - transparantie
+~~~
 
 # Basiskennis algoritmes en AI
 
