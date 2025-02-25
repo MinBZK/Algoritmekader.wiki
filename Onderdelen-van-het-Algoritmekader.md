@@ -12,7 +12,7 @@ _Vereisten_ vormen de fundamentele eisen waaraan algoritmes binnen de Nederlands
 
 Aan wélke vereisten een organisatie moet voldoen, is afhankelijk van je situatie. Als je een hoog-risico AI-systeem hebt volgens de AI Verordening, zul je aan meer vereisten moeten voldoen dan wanneer je een simpel algoritme hebt dat geen AI Systeem is. En als je persoonsgegevens verwerkt in een algoritme, zal moeten worden voldaan aan de AVG. 
 
-De vereisten vind je in de GitHub repository in de map [docs/voldoen-aan-wetten-en-regels/vereisten/](https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/). Meer informatie over de bestandsindeling [lees je hier](Over-het-Algoritmekader#bestandsindeling).
+De vereisten vind je in de GitHub repository in de map <a href="https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/" target="_blank">docs/voldoen-aan-wetten-en-regels/vereisten/</a>. Meer informatie over de bestandsindeling [lees je hier](Over-het-Algoritmekader#bestandsindeling).
 
 
 ## Onderdelen van een Vereiste (voor de bezoeker)
@@ -27,7 +27,7 @@ In het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Reda
 - Risico (Wat is het risico als deze vereiste niet wordt gevolgd?)
 - Maatregelen (Welke maatregelen horen bij deze vereiste?)
 
-[Bekijk de vereisten in het Algoritmekader](https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten) en kies een vereiste om eens te bekijken als voorbeeld.
+<a href="https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten" target="_blank">Bekijk de vereisten in het Algoritmekader</a> en kies een vereiste om eens te bekijken als voorbeeld.
 
 ## Onderdelen van een Vereiste (voor degene die toevoegt of aanpast)
 Wanneer je een vereiste nieuw toevoegt of een bestaande vereiste aanpast, komen bovenstaande onderdelen terug in de broncode van een vereiste, maar niet exáct in dezelfde volgorde.
