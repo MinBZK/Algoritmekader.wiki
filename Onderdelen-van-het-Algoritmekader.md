@@ -12,6 +12,18 @@ _Vereisten_ vormen de fundamentele eisen waaraan algoritmes binnen de Nederlands
 
 Aan wélke vereisten een organisatie moet voldoen, is afhankelijk van je situatie. Als je een hoog-risico AI-systeem hebt volgens de AI Verordening, zul je aan meer vereisten moeten voldoen dan wanneer je een simpel algoritme hebt dat geen AI Systeem is. En als je persoonsgegevens verwerkt in een algoritme, zal moeten worden voldaan aan de AVG. 
 
+De vereisten vind je in de GitHub repository in de map [docs/voldoen-aan-wetten-en-regels/vereisten/](https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/). Meer informatie over de bestandsindeling [lees je hier](Over-het-Algoritmekader#bestandsindeling).
+
+
+## Onderdelen van een Vereiste
+
+Zoals je ook kunt zien in het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Redactiestatuut), heeft een Vereiste de volgende onderdelen:
+
+### a
+
+### b
+
+
 # Maatregelen
 _Maatregelen_ zijn concrete adviezen, met acties en procedures die overheidsinstanties kunnen implementeren om aan de vereisten van het Algoritmekader te voldoen. Ze bieden praktische handvatten voor het waarborgen van bijvoorbeeld transparantie, menselijke controle, duurzaamheid en andere belangrijke aspecten van verantwoorde algoritmes.
 
