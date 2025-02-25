@@ -19,7 +19,7 @@ De `main` branch is de hoofdversie van het Algoritmekader. In principe is dit de
 Indien je al een branch hebt aangemaakt, dan navigeer je op dezelfde wijze naar jouw branch. 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ffbb2c2a-94e8-4a05-ae08-774c3ee2ef8d" width=50% height=50%>
+<img src="https://github.com/user-attachments/assets/ffbb2c2a-94e8-4a05-ae08-774c3ee2ef8d" width=75% height=50%>
 </p>
 
 4. Navigeer vervolgens naar het bestand dat je wilt aanpassen. Als je het bestand niet kan vinden, lees dan eerst meer over de [bestandsindeling](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#bestandsindeling). 
@@ -37,7 +37,7 @@ Je komt nu in de `edit-mode` van het betreffende bestand. Hier kan je een wijzig
 - Indien je meer wijzigingen in 1x wilt doen, kan je dit op dezelfde manier doen in dezelfde branch. 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/0b06a806-5f0c-4c85-babd-34e024735776" width=50% height=75%>
+<img src="https://github.com/user-attachments/assets/0b06a806-5f0c-4c85-babd-34e024735776" width=75% height=75%>
 </p>
 
 7. Als je klaar bent met je wijzigingen is het tijd voor een review van een collega. Dit doe je door een [`pull-request`](https://github.com/MinBZK/Algoritmekader/pulls) aan te maken. Een `pull-request` is een voorstel om een set van wijzigingen uit een `branch` samen te voegen met een andere `branch`. In ons geval wil je altijd jouw wijzigingen uit je eigen branch (in het voorbeeld `release-v2.2/fix-typo`) samenvoegen met de `main` branch. Dan worden jouw wijzigingen ook doorgevoerd in de `main` branch. 
@@ -48,7 +48,7 @@ Je komt nu in de `edit-mode` van het betreffende bestand. Hier kan je een wijzig
 - Klik op `Create pull-request` of `Create draft pull request`. Draft pull request betekent dat het nog in concept is. Dit geeft dus aan dat je nog bezig bent met jouw wijzigingen.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/2bee3278-7dd1-47f2-970f-f58ec505e8ec" width=50% height=75%>
+<img src="https://github.com/user-attachments/assets/2bee3278-7dd1-47f2-970f-f58ec505e8ec" width=75% height=75%>
 </p>
 
 8. **Bekijk de wijzigingen die je hebt gedaan.**
@@ -62,6 +62,6 @@ Nadat je een pull-request hebt aangemaakt, kan je zelf nog controleren of de wij
 - **Alleen de wijzigingen bekijken:** Een andere optie is om alleen de wijzigingen die je hebt gedaan te bekijken. Klik hiervoor op de tab `Files changed`. Hierin zie je alle bestanden die gewijzigd zijn in deze branch. 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/c0899e18-d46e-48e3-a805-969f56126e9c" width=50% height=75%>
+<img src="https://github.com/user-attachments/assets/c0899e18-d46e-48e3-a805-969f56126e9c" width=75% height=75%>
 </p>
 
