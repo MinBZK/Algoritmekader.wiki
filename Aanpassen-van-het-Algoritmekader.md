@@ -16,11 +16,15 @@ Voordat je gaat beginnen zijn er een paar dingen die handig zijn om te weten:
 3. Maak een nieuwe **branch** aan. Dit is een kopie van het Algoritmekader, waarin je jouw aanpassingen kan doen. Geef de branch een logische naam. In dit voorbeeld is dat `release-v2.2/fix-typo`.
 De `main` branch is de hoofdversie van het Algoritmekader. In principe is dit de versie die online staat. 
 
+<p align="center">
 <img src="https://github.com/user-attachments/assets/40448dab-28af-4a43-94d9-7220cf83f791" width=50% height=50%>
+</p>
 
 4. Navigeer vervolgens naar het bestand dat je wilt aanpassen. 
 
+<p align="center">
 <img src="https://github.com/user-attachments/assets/ffc17853-b53a-4751-9582-dd0685e9fdfd" width=50% height=50%>
+</p>
 
 5. 
 
