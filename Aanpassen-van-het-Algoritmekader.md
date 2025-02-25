@@ -65,3 +65,28 @@ Nadat je een pull-request hebt aangemaakt, kan je zelf nog controleren of de wij
 <img src="https://github.com/user-attachments/assets/c0899e18-d46e-48e3-a805-969f56126e9c" width=75% height=75%>
 </p>
 
+9. Als je zelf tevreden bent met je wijzigingen, vul je de informatie in de pull-request nog verder aan. Vul het volgende in:
+
+- Geef aan bij welk [issue](https://github.com/MinBZK/Algoritmekader/issues) jouw wijzigingen horen. Lees meer in de [wiki over hoe we gebruik maken van issues](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#backlog--openstaande-vragen-en-suggesties) in het Algoritmekader. Je kan hier het nummer invullen (als je die weet) of je kan zoeken. 
+Door het koppelen van een issue aan een pull-request wordt de issue automatisch gesloten wanneer de pull-request wordt afgerond.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/cfc7f6d4-f43e-4554-a4df-add9a1a40d0c" width=75% height=75%>
+</p>
+
+- Doorloop de checklist en vul de vinkjes in.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/19e234a9-c6b6-4ace-a4a3-10b83adef611" width=75% height=75%>
+</p>
+
+10. Vraag nu een collega om jouw pull-request te reviewen. Eventueel kan je die collega 'assignen' aan het betreffende pull-request 
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/663390e9-1279-4101-ab0b-3cb5dfe90c4d" width=75% height=75%>
+</p>
+
+## Het reviewen van een pull-request
+
+
+
