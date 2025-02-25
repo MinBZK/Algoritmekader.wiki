@@ -129,7 +129,7 @@ Maatregelen kunnen technisch, procedureel of organisatorisch van aard zijn en va
 Hieronder lees je de broncode van een maatregel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een maatregel wordt toegevoegd of aangepast. De maatregel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een maatregel in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit  template als uitgangspunt gebruiken bij het maken van een nieuwe maatregel.
 
 ~~~
-aaa
+broncode volgt
 ~~~
 
 
@@ -138,6 +138,11 @@ _Hulpmiddelen_ zijn impact assessments, templates, toetsinsgskaders en andere re
 
 Hulpmiddelen kunnen variëren van eenvoudige documentatiesjablonen tot bestaande toetsingskaders en technische standaarden voor het ontwikkelen van algoritmes. Ze weerspiegelen de nieuwste inzichten en best practices die andere (overheids)organisaties al gebruiken.
 
+Hieronder lees je de broncode van een hulpmiddel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een hulpmiddel wordt toegevoegd of aangepast. Het hulpmiddel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een hulpmiddel in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuw hulpmiddel.
+
+~~~
+broncode volgt
+~~~
 
 # Voldoen aan wetten en regels
 De **vereisten, maatregelen en hulpmiddelen** helpen gezamenlijk om te voldoen aan wetten en regels. De pagina _Voldoen aan wetten en regels_ omvat dan ook deze drie sets. Daarnaast bevat deze sectie specifieke uitleg over de AI-Verordening, bestaande uit:
