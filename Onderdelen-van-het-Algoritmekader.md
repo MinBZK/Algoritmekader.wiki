@@ -61,8 +61,7 @@ onderwerp:
 rollen:
 - projectleider
 
-
-<!-- : -->
+<!-- uitlegt volgt nog over deze labels: -->
 soort-toepassing:
 - ai-systeem
 - ai-systeem-voor-algemene-doeleinden
@@ -121,15 +120,18 @@ LET OP: pas wel de code van de vereiste aan, zodat de góede maatregelen worden 
 
 Je kunt in de GitHub repository in de map <a href="https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/" target="_blank">docs/voldoen-aan-wetten-en-regels/vereisten/</a> altijd even kijken in de broncode van bestaande vereisten en dat vergelijken met wat je op de website van het Algoritmekader ziet, om te snappen wat er precies gebeurt bij de vertaling van broncode naar website!
 
+
 # Maatregelen
 _Maatregelen_ zijn concrete adviezen, met acties en procedures die overheidsinstanties kunnen implementeren om aan de vereisten van het Algoritmekader te voldoen. Ze bieden praktische handvatten voor het waarborgen van bijvoorbeeld transparantie, menselijke controle, duurzaamheid en andere belangrijke aspecten van verantwoorde algoritmes.
 
 Maatregelen kunnen technisch, procedureel of organisatorisch van aard zijn en variëren in complexiteit en toepasbaarheid afhankelijk van het type algoritme en de organisatie of -gebruikscontext. Ze zijn ontworpen om flexibel te zijn, en aangepast te kunnen worden aan de specifieke behoeften en risico's van verschillende algoritmische toepassingen en verschillende organisaties.
 
+
 # Hulpmiddelen
 _Hulpmiddelen_ zijn impact assessments, templates, toetsinsgskaders en andere resources die de implementatie van het Algoritmekader ondersteunen. Ze zijn ontwikkeld om de toepassing van vereisten en maatregelen te vergemakkelijken en bieden praktische ondersteuning bij het doorlopen van verschillende stappen in het verantwoord ontwikkelen en inzetten van algoritmes.
 
 Hulpmiddelen kunnen variëren van eenvoudige documentatiesjablonen tot bestaande toetsingskaders en technische standaarden voor het ontwikkelen van algoritmes. Ze weerspiegelen de nieuwste inzichten en best practices die andere (overheids)organisaties al gebruiken.
+
 
 # Voldoen aan wetten en regels
 De **vereisten, maatregelen en hulpmiddelen** helpen gezamenlijk om te voldoen aan wetten en regels. De pagina _Voldoen aan wetten en regels_ omvat dan ook deze drie sets. Daarnaast bevat deze sectie specifieke uitleg over de AI-Verordening, bestaande uit:
@@ -138,12 +140,13 @@ De **vereisten, maatregelen en hulpmiddelen** helpen gezamenlijk om te voldoen a
 - Tijdlijn AI-Verordening
 - Beslishulp AI-verordening
 
+
 # Levenscyclus
 De _levenscyclus_ verwijst naar de verschillende fases die een algoritmeproject doorloopt, van initiële probleemanalyse tot het (eventueel) uitfaseren (de levenscyclus begint met een fase 0: organisatieverantwoordelijkheden, wat adviezen omvat die gaan over de organisatie, voorafgaand aan een specifiek algoritmeproject). Voor elke fase zijn er specifieke vereisten en maatregelen gedefinieerd die relevant zijn voor de uitdagingen en risico's die in die specifieke fase kunnen optreden. De levenscyclus-benadering zorgt voor een continue aandacht voor verantwoordelijkheid gedurende een traject van algoritmeontwikkeling of -inkoop.
 
 De vereisten, maatregelen en hulpmiddelen zijn steeds gekoppeld aan (één of meerdere) fases uit de levenscyclus. Daarmee vormt de levenscyclus een manier van kijken naar (en filteren van) deze drie sets.
 
-De levenscyclus bestaat uit de volgende fases:
+De levenscyclus bestaat uit de volgende fases. Dit zijn ook de codes die gebruikt kunnen worden wanneer je in de broncode van een vereiste, maatregel of hulpmiddel aangeeft aan welke _fases_ dat betreffende bestand gelinkt moet worden.
 
 0. organisatieverantwoordelijkheden
 1. probleemanalyse
@@ -155,15 +158,36 @@ De levenscyclus bestaat uit de volgende fases:
 7. monitoring-en-beheer
 8. uitfaseren
 
+
 # Rollen
 _Rollen_ definiëren de verantwoordelijkheden en taken van verschillende belanghebbenden betrokken bij het ontwikkelen, implementeren en beheren van algoritmes binnen overheidsorganisaties. Het Algoritmekader identificeert sleutelrollen zoals de ontwikkelaar, de jurist, beleid en advies en de projectleider.
 
 De vereisten, maatregelen en hulpmiddelen worden gekoppeld aan (één of meerdere van) de verschillende rollen. Ook de rollen zijn hiermee dus een manier van kijken naar (en filteren van) die drie sets.
 
+In het Algoritmekader bestaan de volgende 4 rollen. Dit zijn ook de codes die gebruikt kunnen worden wanneer je in de broncode van een vereiste, maatregel of hulpmiddel aangeeft aan welke _rollen_ dat betreffende bestand gelinkt moet worden.
+
+- projectleider
+- jurist
+- ontwikkelaar
+- beleid-en-advies
+
 # Onderwerpen
 _Onderwerpen_ vertegenwoordigen de belangrijkste aandachtsgebieden waarop het Algoritmekader zich richt, zoals transparantie, non-discriminatie, privacy en gegevensbescherming. Elk onderwerp omvat een reeks gerelateerde vereisten, maatregelen en hulpmiddelen die gerelateerd zijn aan dat specifieke aspect van verantwoorde algoritmes. De onderwerpen zijn afgeleid uit wettelijke frameworks, ethische principes en maatschappelijke verwachtingen ten aanzien van overheidstoepassingen van algoritmes. Ze bieden een structuur waarbinnen specifieke kwesties kunnen worden geadresseerd en beoordeeld.
 
 De vereisten, maatregelen en hulpmiddelen worden gekoppeld aan (één of meerdere van) de verschillende onderwerpen. Ook de onderwerpen zijn hiermee dus een manier van kijken naar (en filteren van) die drie sets.
+
+In het Algoritmekader komen de volgende onderwerpen voor. Dit zijn ook de codes die gebruikt kunnen worden wanneer je in de broncode van een vereiste, maatregel of hulpmiddel aangeeft aan welke _onderwerpen_ dat betreffende bestand gelinkt moet worden.
+
+- bias-en-non-discriminatie
+- data
+- duurzaamheid
+- governance
+- fundamentele-rechten
+- menselijke-controle
+- privacy-en-gegevensbescherming
+- publieke-inkoop
+- technische-robuustheid-en-veiligheid
+- transparantie
 
 # Basiskennis algoritmes en AI
 
