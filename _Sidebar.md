@@ -11,13 +11,14 @@ Hier vind je instructies over de werking van het Algoritmekader.
 
 - [Onderdelen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader):
 
-  - Vereisten
-  - Maatregelen
-  - Hulpmiddelen
-  - Levenscyclus
-  - Rollen
-  - Onderwerpen
-  - Woordenlijst
+  - [Vereisten](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#Vereisten)
+  - [Maatregelen](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#Maatregelen)
+  - [Hulpmiddelen](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#Hulpmiddelen)
+  - [Voldoen aan wetten en regels](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#Voldoen-aan-wetten-en-regels)
+  - [Levenscyclus](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#Levenscyclus)
+  - [Rollen](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#Rollen)
+  - [Onderwerpen](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#Onderwerpen)
+  - [Basiskennis algoritmes en AI](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#Basiskennis-algoritmes-en-AI)
 
 - [Aanpassen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader):
 
