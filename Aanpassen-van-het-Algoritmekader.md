@@ -80,6 +80,8 @@ Door het koppelen van een issue aan een pull-request wordt de issue automatisch 
 <img src="https://github.com/user-attachments/assets/19e234a9-c6b6-4ace-a4a3-10b83adef611" width=75% height=75%>
 </p>
 
+- Indien je `pull-request` nog op draft staat, zet je deze nog op `Ready for review`. 
+
 10. Vraag nu een collega om jouw pull-request te reviewen. Eventueel kan je die collega 'assignen' aan het betreffende pull-request 
 
 <p align="center">
@@ -87,6 +89,8 @@ Door het koppelen van een issue aan een pull-request wordt de issue automatisch 
 </p>
 
 ## Het reviewen van een pull-request
+Een collega heeft gevraagd of je een pull-request wil reviewen. Wat nu?
 
+Open de betreffende pull-request. 
 
 
