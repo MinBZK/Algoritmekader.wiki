@@ -53,7 +53,9 @@ Je komt nu in de `edit-mode` van het betreffende bestand. Hier kan je een wijzig
 
 8. **Bekijk de wijzigingen die je hebt gedaan.**
 Nadat je een pull-request hebt aangemaakt, kan je zelf nog controleren of de wijzigingen die je hebt gedaan kloppen. Dit kan op twee manieren:
-- **Tijdelijke preview:** Nadat je een pull-request hebt aangemaakt, wordt er automatisch een tijdelijke preview van de website met jouw wijzigingen erin aangemaakt. Dit is een tijdelijke link, die het mogelijk maakt dat je kan zien hoe jouw wijzigingen er straks uit zien op de website. Je kan deze link vinden in de pagina van de pull-request door onderstaand 'bericht' (herkenbaar door de raket 🚀) :
+- **Tijdelijke preview:** Nadat je een pull-request hebt aangemaakt, wordt er automatisch een tijdelijke preview van de website met jouw wijzigingen erin aangemaakt. Dit is een tijdelijke link, die het mogelijk maakt dat je kan zien hoe jouw wijzigingen er straks uit zien op de website. Je kan deze link vinden in de pagina van de pull-request door onderstaand 'bericht' (herkenbaar door de raket 🚀).
+
+Bij elke aanpassing (of 'commit') die je doorvoert, wordt deze preview ververst. Let op: soms duurt het 1 of 2 minuten voordat de preview-link is gegenereerd of ververst. 
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/d7379cc8-6c56-4833-aad0-3d9d5f3fc6e9" width=50% height=75%>
