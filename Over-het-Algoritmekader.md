@@ -38,6 +38,8 @@ De nummering werkt als volgt:
 
 Het is belangrijk dat er bij **inhoudelijke** wijzigingen een nieuwe versienummer wordt aangemaakt (bijvoorbeeld `v2.1` naar `v2.2`. In sommige gevallen is er een extra extensie aan toegevoegd (bijvoorbeeld `v1.6.1`).  Dat geeft aan dat er tussentijds toch een wijziging is geweest. Dit zijn nooit inhoudelijke wijzigingen, maar het oplossen van (technische) fouten of bugs. 
 
+De versie die online staat op de [website](https://minbzk.github.io/Algoritmekader/) is altijd de versie die hoort bij het meest recente versienummer. 
+
 ## Hoe maak je een nieuwe release?
 Pas wanneer je een nieuwe release aanmaakt, worden aanpassingen die in de `main` branch zijn gedaan zichtbaar op de [website](https://minbzk.github.io/Algoritmekader/). Dit gebeurt door dit [script](https://github.com/MinBZK/Algoritmekader/blob/main/.github/workflows/main.yaml). Onderstaand staat beschreven hoe je een nieuwe release aanmaakt:
 
