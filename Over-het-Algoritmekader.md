@@ -17,10 +17,44 @@ De gebruikte versienummers van de verschillende softwarepackages zijn te vinden 
 
 ![afbeelding](https://github.com/user-attachments/assets/b85ede4a-b9d4-4e95-8d9d-6c185c7c1bca)
 
-
-
 # Nieuwe versies / releases
 
+Het Algoritmekader werkt met versienummers. In 2024 werd er ongeveer eens in de 6 weken een nieuwe versie van het AK gepubliceerd. Er is voor deze werkwijze gekozen omdat:
+- Dit duidelijkheid geeft aan gebruikers: voor gebruikers is duidelijk wanneer de inhoud van het AK verandert. Eventueel kan je als gebruiker ook terug naar een oude versie
+- Dit voor het team duidelijkheid brengt in wanneer je iets publiceert in het AK. Bij iedere release wordt er gekeken welk stuk inhoud 'af' genoeg is voor publicatie. Dit brengt structuur.  
+
+Bij [releases](https://github.com/MinBZK/Algoritmekader/releases) kan je zien welke releases er zijn geweest, en kan je ook de broncode van iedere versie van het AK terugvinden. 
+
+De nummering werkt als volgt:
+
+- `v1.1`
+- `v1.2`
+- `v1.3`
+- `...`
+- `v1.6`
+- `v1.6.1`
+- `v2.0`
+- `v.2.1`
+
+Het is belangrijk dat er bij **inhoudelijke** wijzigingen een nieuwe versienummer wordt aangemaakt (bijvoorbeeld `v2.1` naar `v2.2`. In sommige gevallen is er een extra extensie aan toegevoegd (bijvoorbeeld `v1.6.1`).  Dat geeft aan dat er tussentijds toch een wijziging is geweest. Dit zijn nooit inhoudelijke wijzigingen, maar het oplossen van (technische) fouten of bugs. 
+
 ## Hoe maak je een nieuwe release?
+Pas wanneer je een nieuwe release aanmaakt, worden aanpassingen die in de `main` branch zijn gedaan zichtbaar op de [website](https://minbzk.github.io/Algoritmekader/). Dit gebeurt door dit [script](https://github.com/MinBZK/Algoritmekader/blob/main/.github/workflows/main.yaml). Onderstaand staat beschreven hoe je een nieuwe release aanmaakt:
+
+1. Ga naar [Releases](https://github.com/MinBZK/Algoritmekader/releases) in de Github repository. 
+
+![Screenshot 2025-02-26 at 10 42 06](https://github.com/user-attachments/assets/4dd63a64-5bb6-4903-bf6e-c69030a6ba0e)
+
+2. Klik op de knop `Draft a new release`
+
+3. Maak nu een nieuwe `tag` die het juiste versienummer aangeeft. 
+
+4. Geef een passende titel aan de release. Dit is bijvoorbeeld `Algoritmekader v2.1`
+
+5. Klik op `Generate release notes` om een automatisch een lijst te genereren van de aanpassingen die er zijn geweest sinds de laatste versie. 
+
+6. Eventueel kan je de release nog als `draft` opslaan. 
+
+7. Als je klaar bent voor de release, klik je op `Publish release`. Het kan nu even duren voordat de aanpassingen zichtbaar zijn op de [website](https://minbzk.github.io/Algoritmekader/). 
 
 # Backlog / openstaande vragen en suggesties
