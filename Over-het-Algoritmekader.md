@@ -60,3 +60,7 @@ Pas wanneer je een nieuwe release aanmaakt, worden aanpassingen die in de `main`
 7. Als je klaar bent voor de release, klik je op `Publish release`. Het kan nu even duren voordat de aanpassingen zichtbaar zijn op de [website](https://minbzk.github.io/Algoritmekader/). 
 
 # Backlog / openstaande vragen en suggesties
+
+Het AK moet de komende periode geactualiseerd worden. Openstaande vragen, suggesties en gevonden fouten worden verzameld bij [Issues](https://github.com/MinBZK/Algoritmekader/issues). Iedereen kan een issue aanmaken. Dit doen we vaak zelf, om overzicht te houden in ons werk, maar ook gebruikers kunnen hier vragen stellen of suggesties doen. 
+
+Je kan deze lijst van taken dus zien als de backlog voor het Algoritmekader.  
