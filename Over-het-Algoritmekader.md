@@ -66,3 +66,4 @@ Het AK moet de komende periode geactualiseerd worden. Openstaande vragen, sugges
 Je kan deze lijst van taken dus zien als de backlog voor het Algoritmekader.  
 
 Wanneer je een taak hebt afgehandeld, kan je het issue 'sluiten'.
+Als je een issue koppelt aan een pull-request, wordt het issue automatisch gesloten wanneer een pull-request wordt gemergd. 
