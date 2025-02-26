@@ -22,3 +22,6 @@ Hier vind je instructies over de werking van het Algoritmekader.
 
 - [Aanpassen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader):
 
+  - [Voordat je gaat aanpassen](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader#voordat-je-gaat-beginnen-met-aanpassen)
+  - [Stappenplan](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader#stappenplan)
+  - [Het reviewen van een pull-request](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader#het-reviewen-van-een-pull-request)
