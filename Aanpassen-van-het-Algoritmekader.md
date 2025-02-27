@@ -7,7 +7,7 @@ Op deze pagina vind je een instructie die je kan volgen als je aanpassingen wilt
 Voordat je gaat beginnen zijn er een paar dingen die handig zijn om te weten:
 
 - We werken met het vier-ogen-principe. Dat betekent dat je nooit zomaar een aanpassing kan doen, maar er altijd een review van een collega nodig is. Een collega moet jouw wijziging altijd goedkeuren.
-- Wijzigingen zijn niet gelijk zichtbaar op de [website](https://minbzk.github.io/Algoritmekader/). Deze worden pas zichtbaar nadat er een nieuwe release is aangemaakt.  
+- Wijzigingen zijn niet gelijk zichtbaar op de [website](https://minbzk.github.io/Algoritmekader/). Deze worden pas zichtbaar nadat er een nieuwe [release](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#nieuwe-versies--releases) is aangemaakt.  
 - Github terminologie. Github maakt gebruik van een aantal termen, waarvan het handig is om te weten wat ze betekenen. 
 
 | term | uitleg |
@@ -19,7 +19,7 @@ Voordat je gaat beginnen zijn er een paar dingen die handig zijn om te weten:
 | merge | samenvoegen van verschillende wijzigingen uit verschillende branches |
 | release | nieuwe versie van het project, met een versienummer |
 
-Hoe deze begrippen met elkaar samenhangen blijkt uit onderstaand figuur
+Hoe deze begrippen met elkaar samenhangen blijkt uit onderstaand figuur:
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/e077c7b0-b922-4060-bf37-c8dc1a9266cd" width=75% height=50%>
