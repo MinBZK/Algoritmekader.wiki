@@ -94,7 +94,8 @@ In een vereiste zou dit er dus uit kunnen zien als:
 ~~~
 levenscyclus:
 - ontwerp
-- implementatie~~~
+- implementatie
+~~~
 
 ### Vereiste koppelen aan onderwerpen
 Op dezelfde manier als het koppelen aan fases uit de levenscyclus, koppel je een vereiste aan één of meerdere onderwerpen:
@@ -110,13 +111,15 @@ onderwerp:
 - privacy-en-gegevensbescherming
 - publieke-inkoop
 - technische-robuustheid-en-veiligheid
-- transparantie~~~
+- transparantie
+~~~
 
 In een vereiste ziet dat er bijvoorbeeld uit als:
 ~~~
 onderwerp:
 - governance
-- transparantie~~~
+- transparantie
+~~~
 
 ### Vereiste koppelen aan rollen
 En hetzelfde geldt voor de rollen:
@@ -126,12 +129,14 @@ rollen:
 - projectleider
 - jurist
 - ontwikkelaar
-- beleid-en-advies~~~
+- beleid-en-advies
+~~~
 
 In een uiteindelijke vereiste:
 ~~~
 rollen:
-- projectleider~~~
+- projectleider
+~~~
 
 
 ### Vereisten koppelen aan de labels van de beslishulp
