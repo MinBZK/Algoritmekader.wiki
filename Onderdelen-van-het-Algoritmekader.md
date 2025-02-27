@@ -369,10 +369,11 @@ Het script [analysis-maatregelen.py](https://github.com/MinBZK/Algoritmekader/bl
 
 De volgende stukjes code blijven in elke maatregel staan, en hoef je niet aan te passen:
 
+```
 <!-- het volgende kun je laten staan, dit is nodig voor de styling van de website -->
 hide:
 - navigation
----
+```
 
 <!-- Onderstaande comment met "tags" laten staan, dit is nodig voor het functioneren van de website -->
 <!-- tags -->
