@@ -4,4 +4,4 @@ Welkom op de Algoritmekader wiki! Op deze pagina vind je meer informatie over:
 
 - [de onderdelen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader)
 
-- [Aanpassen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader)
+- [aanpassen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader)
