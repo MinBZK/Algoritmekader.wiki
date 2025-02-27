@@ -402,11 +402,6 @@ Gebruik voor voorbeelden de volgende opmaak:
 
 ```
 
-~~~
-broncode volgt
-~~~
-
-
 # Hulpmiddelen
 _Hulpmiddelen_ zijn impact assessments, templates, toetsinsgskaders en andere resources die de implementatie van het Algoritmekader ondersteunen. Ze zijn ontwikkeld om de toepassing van vereisten en maatregelen te vergemakkelijken en bieden praktische ondersteuning bij het doorlopen van verschillende stappen in het verantwoord ontwikkelen en inzetten van algoritmes.
 
