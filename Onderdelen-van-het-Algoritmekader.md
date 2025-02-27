@@ -16,7 +16,7 @@ De vereisten vind je in de GitHub `repository` in de map <a href="https://github
 
 
 ## Onderdelen van een Vereiste (voor de bezoeker)
-In het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Redactiestatuut), zie je de onderdelen die een Vereiste heeft wanneer een gebruiker van het Algoritmekader de vereiste bekijkt. **(link volgt)**
+In het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Redactiestatuut, in wording), zie je de onderdelen die een Vereiste heeft wanneer een gebruiker van het Algoritmekader de vereiste bekijkt.
 
 - Naam vereiste (De titel van de pagina)
 - Filters (Aan welke fases, rollen en onderwerpen is een vereiste gelinkt?)
@@ -27,7 +27,7 @@ In het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Reda
 - Risico (Wat is het risico als deze vereiste niet wordt gevolgd?)
 - Maatregelen (Welke maatregelen horen bij deze vereiste?)
 
-<a href="https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten" target="_blank">Bekijk de vereisten in het Algoritmekader</a> en kies een vereiste om die eens te bestuderen als voorbeeld. Dit is wat een gebruiker ook ziet. Hieronder wordt verder ingegaan op de onderdelen van een vereiste als je die als editor toevoegt of aanpast. Uitleg over de stappen die nodig zijn óm iets toe te voegen of aan te passen, vindt je hier. **(link volgt)**
+<a href="https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten" target="_blank">Bekijk de vereisten in het Algoritmekader</a> en kies een vereiste om die eens te bestuderen als voorbeeld. Dit is wat een gebruiker ook ziet. Hieronder wordt verder ingegaan op de onderdelen van een vereiste als je die als editor toevoegt of aanpast. Uitleg over de stappen die nodig zijn óm iets toe te voegen of aan te passen, [vindt je hier](https://github.com/MinBZK/Algoritmekader/wiki/Aanpassen-van-het-Algoritmekader).
 
 ## Onderdelen van een Vereiste (voor degene die toevoegt of aanpast)
 Wanneer je een nieuwe vereiste toevoegt of een vereiste aanpast, komen bovenstaande onderdelen terug in de broncode van een vereiste, maar niet exáct in dezelfde volgorde.
