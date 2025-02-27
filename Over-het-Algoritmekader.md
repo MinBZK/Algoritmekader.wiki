@@ -17,6 +17,8 @@ De gebruikte versienummers van de verschillende softwarepackages zijn te vinden 
 
 ![afbeelding](https://github.com/user-attachments/assets/b85ede4a-b9d4-4e95-8d9d-6c185c7c1bca)
 
+- We maken gebruik van [markdown](https://www.markdownguide.org/) bestanden, te herkennen aan de extensie `.md`. Dit is een formaat voor platte tekstbestanden. Met behulp van [basis syntax](https://www.markdownguide.org/basic-syntax/) van markdown bestanden kan je eenvoudig de tekst opmaken: koppen toevoegen, tekst dikgedrukt maken, opsommingen maken, etc.  Daarnaast maken we gebruik van [material for mkdocs](https://squidfunk.github.io/mkdocs-material) waardoor er meer opties zijn voor vormgeving, zoals [aparte blokken voor opmerkingen](https://squidfunk.github.io/mkdocs-material/reference/admonitions/). 
+
 # Nieuwe versies / releases
 
 Het Algoritmekader werkt met versienummers. In 2024 werd er ongeveer eens in de 6 weken een nieuwe versie van het AK gepubliceerd. Er is voor deze werkwijze gekozen omdat:
