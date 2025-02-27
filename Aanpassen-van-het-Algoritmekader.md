@@ -25,7 +25,7 @@ Hoe deze begrippen met elkaar samenhangen blijkt uit onderstaand figuur:
 <img src="https://github.com/user-attachments/assets/e077c7b0-b922-4060-bf37-c8dc1a9266cd" width=75% height=50%>
 </p>
 
-## Stappenplan 
+## Stappenplan aanpassing doen in Github
 ### Stap 1: maak een Github account 
 Maak een [Github account](https://github.com/) aan, of log in op Github.
 
