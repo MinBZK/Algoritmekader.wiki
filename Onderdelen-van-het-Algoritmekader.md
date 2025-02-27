@@ -40,7 +40,7 @@ Hieronder zie je de broncode van een vereiste, per onderdeel toegelicht. Daarin 
 Je kunt bovendien in de GitHub `repository` in de map <a href="https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/" target="_blank">docs/voldoen-aan-wetten-en-regels/vereisten/</a> altijd even kijken in de broncode van bestaande vereisten en dat vergelijken met wat je op de website van het Algoritmekader ziet, om te snappen wat er precies gebeurt bij de vertaling van broncode naar website!
 
 > [!WARNING]
-> Let op: alle onderstaande metadata wordt ook gebruikt in andere applicaties, zoals de **beslishulp AI-Verordening** en de [Algoritme Management Toolkit (AMT)](https://minbzk.github.io/ai-validation/projects/amt/).
+> Let op: alle onderstaande metadata wordt ook gebruikt in andere applicaties, zoals de [beslishulp AI-Verordening](https://ai-verordening-beslishulp.apps.digilab.network/) en de [Algoritme Management Toolkit (AMT)](https://minbzk.github.io/ai-validation/projects/amt/).
 > Dit betekent dat alle metadata correct moet worden ingevuld, omdat anders applicaties die het Algoritmekader als input gebruiken er afhankelijk van zijn.
 
 ### Bestandstitel van een vereiste
