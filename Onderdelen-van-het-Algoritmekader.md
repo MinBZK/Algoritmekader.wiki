@@ -173,9 +173,9 @@ Onderstaand een overzicht van alle mogelijke labels:
 - `geen-open-source`
 - `niet-van-toepassing`
 
-Bij iedere vereiste moeten de voor die vereiste relevante labels worden toegevoegd aan de metadata. Bijvoorbeeld, het label: `risicogroep`: `hoog-risico-ai-systeem` wordt alleen toegevoegd aan een vereiste wanneer dit een vereise is die geldt voor hoog-risico-AI-systemen. 
+Bij iedere vereiste moeten de voor die vereiste relevante labels worden toegevoegd aan de metadata. Bijvoorbeeld, het label: `risicogroep`: `hoog-risico-ai-systeem` wordt alleen toegevoegd aan een vereiste wanneer dit een vereiste is die geldt voor hoog-risico-AI-systemen. 
 
-Hierdoor is het mogelijk om op de pagina van [vereisten](https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten/) te filteren op basis van de beslishulp. Dat gebeurt op basis van combinatie van de verschillende labels.
+Hierdoor is het mogelijk om op de pagina van [vereisten](https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten/) te filteren op basis van de beslishulp. Dat gebeurt op basis van combinatie van deze verschillende labels.
 
 Voorbeeld:
 
@@ -217,20 +217,27 @@ Hier staat nog een keer duidelijk de verplichting/regel/gewenste situatie waar e
 ~~~
 
 ### Toelichting van een vereiste
+Hier staat in enkele alinea's meer uitgelegd over de vereiste. Wat moet de gebruiker wel/niet doen? Wanneer? En volgens welke wet? Hoe moet die regel geïnterpreteerd worden?
 
+Dit stuk vormt vaak de bulk van een vereiste pagina, zowel in de broncode, als uiteindelijk voor de gebruiker/lezer.
 ~~~
 ## Toelichting
-Hier staat in enkele alinea's meer uitgelegd over de vereiste. Wat moet de gebruiker wel/niet doen? Wanneer? En volgens welke wet? Hoe moet die regel geïnterpreteerd worden?
+Hier staat in enkele alinea's meer uitgelegd over de vereiste.
+
+Wat moet de gebruiker wel/niet doen? Wanneer? En volgens welke wet?
+
+Hoe moet die regel geïnterpreteerd worden?
 ~~~
 
 ### Bronnen van een vereiste
+Hier staan, als lijstje, de bronnen van de vereiste. Liefst worden hier de exacte artikelen genoemd uit de betreffende wet, inclusief een link naar de wet.
 
 ~~~
 ## Bronnen
 
-- hier staan, als lijstje, de bronnen van deze vereiste (denk aan de extra enter vóór en na een lijstje met koppeltekens).
-- liefst worden hier de exacte artikelen genoemd uit de betreffende wet, inclusief een link naar de wet op
-- [Artikel 12345, Voorbeeldwet](hier staat de url)
+- (denk aan de extra enter vóór en na een lijstje met koppeltekens).
+- [Artikel 12345, Voorbeeldwet](www.url van wetsartikel.nl)
+
 ~~~
 
 ### Niet weghalen
