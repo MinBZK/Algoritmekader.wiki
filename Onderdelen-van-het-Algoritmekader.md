@@ -12,7 +12,7 @@ _Vereisten_ vormen de fundamentele eisen waaraan algoritmes binnen de Nederlands
 
 Aan wélke vereisten een organisatie moet voldoen, is afhankelijk van je situatie. Als je een hoog-risico AI-systeem hebt volgens de AI Verordening, zul je aan meer vereisten moeten voldoen dan wanneer je een simpel algoritme hebt dat geen AI Systeem is. En als je persoonsgegevens verwerkt in een algoritme, zal moeten worden voldaan aan de AVG. 
 
-De vereisten vind je in de GitHub repository in de map <a href="https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/" target="_blank">docs/voldoen-aan-wetten-en-regels/vereisten/</a>. Meer informatie over de bestandsindeling [lees je hier](Over-het-Algoritmekader#bestandsindeling).
+De vereisten vind je in de GitHub `repository` in de map <a href="https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/" target="_blank">docs/voldoen-aan-wetten-en-regels/vereisten/</a>. Meer informatie over de bestandsindeling [lees je hier](Over-het-Algoritmekader#bestandsindeling).
 
 
 ## Onderdelen van een Vereiste (voor de bezoeker)
@@ -30,38 +30,115 @@ In het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Reda
 <a href="https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten" target="_blank">Bekijk de vereisten in het Algoritmekader</a> en kies een vereiste om die eens te bestuderen als voorbeeld. Dit is wat een gebruiker ook ziet. Hieronder wordt verder ingegaan op de onderdelen van een vereiste als je die als editor toevoegt of aanpast. Uitleg over de stappen die nodig zijn óm iets toe te voegen of aan te passen, vindt je hier. **(link volgt)**
 
 ## Onderdelen van een Vereiste (voor degene die toevoegt of aanpast)
-Wanneer je een vereiste nieuw toevoegt of een bestaande vereiste aanpast, komen bovenstaande onderdelen terug in de broncode van een vereiste, maar niet exáct in dezelfde volgorde.
-Alle metadata van een vereiste, die ervoor zorgt dat de vereiste aan de juiste rol, fase, onderwerp en labels uit de AI-Verordening wordt gekoppeld, staat bijvoorbeeld bovenaan de broncode van een vereiste.
+Wanneer je een nieuwe vereiste toevoegt of een vereiste aanpast, komen bovenstaande onderdelen terug in de broncode van een vereiste, maar niet exáct in dezelfde volgorde.
+Alle _metadata_ van een vereiste, die ervoor zorgt dat de vereiste aan de juiste rol, fase, onderwerp en labels uit de AI-Verordening wordt gekoppeld, staat bijvoorbeeld bovenaan de broncode van een vereiste.
 
-Hieronder lees je de broncode van een vereiste. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een vereiste wordt toegevoegd of aangepast. De vereiste is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een vereiste in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuwe vereiste. 
+De vereiste is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang `.md`.  Markdown is de manier van styling. Dit is goed leesbare code, waarbij tekst wordt opgemaakt met heel korte stukjes code zoals `**Bold tekst**` of `# Titel` en `## Subtitel`, zodat het geheel leesbaar blijft. Lees hier meer over opmaak in Markdown code. **(link volgt)**
 
+Hieronder zie je de broncode van een vereiste, per onderdeel toegelicht. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een vereiste wordt toegevoegd of aangepast. Een template van een volledige vereiste in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuwe vereiste. 
+
+Je kunt bovendien in de GitHub `repository` in de map <a href="https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/" target="_blank">docs/voldoen-aan-wetten-en-regels/vereisten/</a> altijd even kijken in de broncode van bestaande vereisten en dat vergelijken met wat je op de website van het Algoritmekader ziet, om te snappen wat er precies gebeurt bij de vertaling van broncode naar website!
+
+### Bestandstitel van een vereiste
+Gebruik voor de titel van het vereiste-bestand allereerst het `id` (lees hieronder meer daarover), en vul dat aan met één of enkele keywords die de vereiste omschrijven. Let op dat het vereiste-bestand eindigt in de bestandsuitgang `.md`.
+Bijvoorbeeld: `aia-03-risicobeheersysteem.md`.
+
+### Titel
+Dit is de titel van de vereiste-pagina, en staat ook helemaal bovenaan op de pagina van een vereiste. Deze moet dus bondig zijn, en helder uitdrukken wat precies de regel of verplichting is:
 ~~~
 ---
 title: Hier staat de titel, die in 1 zin de regel/wet/verplichting/gewenste situatie beschrijft.
+~~~
 
-id: urn:nl:ak:ver:aia-00 <!-- dit is een uniek nummer voor elke vereiste,
-dat eindigt in een code die de wet beschrijft (aia voor AI-verordening, avg voor de AVG, etc.)
-en een cijfer voor de volgorde van vereisten binnen alle vereisten in het Algoritmekader afkomstig uit die wet -->
+### id
+Op de regel eronder volgt het `id` van een vereiste. Dit is een uniek nummer, waarmee de vereiste gevonden kan worden, en naar verwezen kan worden. Let dus altijd goed op dat dit nummer uniek blijft. In dit `id` komt ook de wet terug die de bron vormde voor de vereiste, zoals `aia` voor AI-verordening, `avg` voor de AVG, etc. Tot slot wordt met het unieke nummer de volgorde van vereisten bepaald. Bínnen alle vereisten afkomstig uit bijvoorbeeld de AVG, geven we met het cijfer aan het einde van het `id` aan de hoeveelste vereiste dit is, bínnen het gehele lijstje.
 
+Van het id is het belangrijk om voor een vereiste dus te checken:
+
+- begint het met `urn:nl:ak:ver`? (`ver` staat voor "vereiste")
+- klopt de code die de wet aanduidt? Bij twijfel, controleer de huidige vereisten op bestaande wetgeving. Voeg je een vereiste uit een nieuwe wet toe, die nog niet voorkam in het Algoritmekader, maak dan een nieuwe 3-letterige (unieke) code aan voor die wet.
+- klopt het eindcijfer (dat bestaat uit 2 cijfers)? Bekijk de hele lijst met vereisten op de Algoritmekader website, of controleer de map met vereiste-bestanden om te checken of de volgorde nog klopt.
+- klopt het `id` met de bestandsnaam? Dus begint de bestandsnaam met hetzelfde `id`?
+
+~~~
+id: urn:nl:ak:ver:aia-03
+~~~
+
+### Toelichting
+
+~~~
 toelichting: Hier staat in enkele zinnen uitgelegd wat de regel inhoudt. Maximaal 40 woorden.
 Deze toelichting wordt momenteel niet gebruikt op de website (voorheen wel), en is optioneel.
+~~~
 
-<!-- nu volgt een (korte) lijst van de fases uit de levenscyclus waar deze vereiste bij hoort.
-Dat moet er minimaal 1 zijn, en liefst maximaal 3. Lees verderop bij Levenscyclus uit welke fase-codes je kunt kiezen. -->
+### Vereiste koppelen aan levenscyclus
+Nu volgt een (korte) lijst van de fases uit de levenscyclus waar deze vereiste bij hoort. Dat doe je op de volgende manier, waarbij hier álle fases zijn gegeven. In een vereiste moet dat er minimaal 1 zijn, en liefst maximaal 3. Lees verderop bij Levenscyclus meer over de levenscyclus.
+
+~~~
+levenscyclus:
+- organisatieverantwoordelijkheden
+- probleemanalyse
+- ontwerp
+- dataverkenning-en-datapreparatie
+- ontwikkelen
+- verificatie-en-validatie
+- implementatie
+- monitoring-en-beheer
+- uitfaseren
+~~~
+
+In een vereiste zou dit er dus uit kunnen zien als:
+~~~
 levenscyclus:
 - ontwerp
 - implementatie
+~~~
 
-<!-- idem voor onderwerpen: -->
+### Vereiste koppelen aan onderwerpen
+Op dezelfde manier als het koppelen aan fases uit de levenscyclus, koppel je een vereiste aan één of meerdere onderwerpen:
+
+~~~
+onderwerp:
+- bias-en-non-discriminatie
+- data
+- duurzaamheid
+- governance
+- fundamentele-rechten
+- menselijke-controle
+- privacy-en-gegevensbescherming
+- publieke-inkoop
+- technische-robuustheid-en-veiligheid
+- transparantie
+~~~
+
+In een vereiste ziet dat er bijvoorbeeld uit als:
+~~~
 onderwerp:
 - governance
 - transparantie
 
-<!-- idem voor rollen: -->
+~~~
+
+### Vereiste koppelen aan rollen
+En hetzelfde geldt voor de rollen:
+
+~~~
 rollen:
 - projectleider
+- jurist
+- ontwikkelaar
+- beleid-en-advies
+~~~
 
+In een uiteindelijke vereiste:
+~~~
+rollen:
+- projectleider
+~~~
+
+### Vereiste koppelen aan de AI-Verordening
 <!-- uitlegt volgt nog over deze labels: -->
+~~~
 soort-toepassing:
 - ai-systeem
 - ai-systeem-voor-algemene-doeleinden
@@ -81,7 +158,11 @@ open-source:
 uitzondering: 
 - risicogroep-uitzondering-van-toepassing
 - ("soort-toepassing-ai-systeem-voor-algemene-doeleinden" || "soort-toepassing-ai-systeem") && "open-source-open-source" && "transparantieverplichting-geen-transparantieverplichting" && "risicogroep-geen-hoog-risico-ai-systeem"
+~~~
 
+### Niet weghalen
+De volgende stukjes code blijven in elke vereiste staan, en hoef je niet aan te passen:
+~~~
 <!-- het volgende kun je laten staan, dit is nodig voor de styling van de website -->
 hide:
 - navigation
@@ -89,36 +170,56 @@ hide:
 
 <!-- Onderstaande comment met "tags" laten staan, dit is nodig voor het functioneren van de website -->
 <!-- tags -->
+~~~
 
+### De vereiste zelf
+~~~
 ## Vereiste
 Hier staat nog een keer duidelijk de verplichting/regel/gewenste situatie waar een organisatie zich aan móet houden. Dit kan vaak hetzelfde zijn als de title of toelichting die je hierboven in de metadata hebt meegegeven.
+~~~
 
+### Toelichting van een vereiste
+
+~~~
 ## Toelichting
 Hier staat in enkele alinea's meer uitgelegd over de vereiste. Wat moet de gebruiker wel/niet doen? Wanneer? En volgens welke wet? Hoe moet die regel geïnterpreteerd worden?
+~~~
 
+### Bronnen van een vereiste
+
+~~~
 ## Bronnen
 
 - hier staan, als lijstje, de bronnen van deze vereiste (denk aan de extra enter vóór en na een lijstje met koppeltekens).
 - liefst worden hier de exacte artikelen genoemd uit de betreffende wet, inclusief een link naar de wet op
 - [Artikel 12345, Voorbeeldwet](hier staat de url)
-
-## Van toepassing op 
-<!-- Onderstaande comment met "tags-ai-act" laten staan, dit is nodig voor het functioneren van de website. Hier komen de goede labels te staan, afhankelijk van wat er in de metadata is aangegeven bij de verschillende AI-Verordening labels / profielen -->
-<!-- tags-ai-act -->
-
-## Risico
-Hier staat uitgelegd, in één alinea, wat het risico is als deze vereiste níet wordt geïmplementeerd.
-
-## Maatregelen { data-search-exclude }
-
-<!-- Onderstaande tag met "list_maatregelen" is nodig voor het juist laten zien van een lijstje met de bijbehorende maatregelen bij deze vereiste. In maatregelbestanden wordt aangegeven bij welke vereisten die maatregel hoort.
-LET OP: pas wel de code van de vereiste aan, zodat de góede maatregelen worden gebruikt. Waar hieronder dus nog "aia-02-documentatie-beoordeling-niet-hoog-risico-ai" staat, maak daarvan de bestandsnaam van de vereiste die je nu aan het aanpassen/toevoegen bent (exclusief de bestandsuitgang .md) -->
-
-<!-- list_maatregelen vereiste/aia-02-documentatie-beoordeling-niet-hoog-risico-ai no-search no-onderwerp no-rol no-levenscyclus -->
-
 ~~~
 
-Je kunt in de GitHub repository in de map <a href="https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/" target="_blank">docs/voldoen-aan-wetten-en-regels/vereisten/</a> altijd even kijken in de broncode van bestaande vereisten en dat vergelijken met wat je op de website van het Algoritmekader ziet, om te snappen wat er precies gebeurt bij de vertaling van broncode naar website!
+### Niet weghalen
+Onderstaande titel `Van toepassing op`, en de code met `tags-ai-act` laten staan, dit is nodig voor het functioneren van de website. Hier komen de goede labels te staan, afhankelijk van wat er in de metadata is aangegeven bij de verschillende AI-Verordening labels / profielen (zie hierboven).
+
+~~~
+## Van toepassing op 
+<!-- tags-ai-act -->
+~~~
+
+### Risico van een vereiste
+
+~~~
+## Risico
+Hier staat uitgelegd, in één alinea, wat het risico is als deze vereiste níet wordt geïmplementeerd.
+~~~
+
+### De maatregelen die horen bij een vereiste
+Onderstaande tag met `list_maatregelen` is nodig voor het juist laten zien van een lijstje met de bijbehorende maatregelen bij deze vereiste. In maatregelbestanden wordt aangegeven bij welke vereisten die maatregel hoort.
+
+LET OP: pas wel de code van de vereiste aan, zodat de góede maatregelen worden gebruikt. Waar hieronder dus nog `aia-02-documentatie-beoordeling-niet-hoog-risico-ai` staat, maak daarvan de bestandsnaam van de vereiste die je nu aan het aanpassen/toevoegen bent (exclusief de bestandsuitgang .md).
+
+~~~
+## Maatregelen { data-search-exclude }
+
+<!-- list_maatregelen vereiste/aia-02-documentatie-beoordeling-niet-hoog-risico-ai no-search no-onderwerp no-rol no-levenscyclus -->
+~~~
 
 
 # Maatregelen
@@ -157,7 +258,7 @@ De _levenscyclus_ verwijst naar de verschillende fases die een algoritmeproject 
 
 De vereisten, maatregelen en hulpmiddelen zijn steeds gekoppeld aan (één of meerdere) fases uit de levenscyclus. Daarmee vormt de levenscyclus een manier van kijken naar (en filteren van) deze drie sets.
 
-De levenscyclus bestaat uit de volgende fases. Dit zijn ook de codes die gebruikt kunnen worden wanneer je in de broncode van een vereiste, maatregel of hulpmiddel aangeeft aan welke _fases_ dat betreffende bestand gelinkt moet worden.
+De levenscyclus bestaat uit de volgende fases. Dit zijn ook de codes die gebruikt kunnen worden wanneer je in de broncode van een vereiste, maatregel of hulpmiddel aangeeft aan welke _fases_ dat betreffende bestand gelinkt moet worden (zie voor uitleg hierover het kopje "Vereiste koppelen aan levenscyclus" hierboven).
 
 ~~~
 0. organisatieverantwoordelijkheden
