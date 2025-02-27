@@ -356,11 +356,12 @@ In het Algoritmekader komen de volgende onderwerpen voor. Dit zijn ook de codes 
 
 # Basiskennis algoritmes en AI
 
-## Soorten algoritmes
-
-## Risico van AI-systemen
-
-## Impact van algoritmes
-
-## Woordenlijst
+## Woordenlijst 
 De _woordenlijst_ biedt een verzameling definities van (technische) termen, concepten en jargon die in het Algoritmekader worden gebruikt. Het zorgt voor een gemeenschappelijk begrip en consistente interpretatie van terminologie door gebruikers van het Algoritmekader. De definities zijn zorgvuldig opgesteld om zowel technische nauwkeurigheid als toegankelijkheid voor niet-technische lezers te waarborgen.
+
+Er zijn twee plekken waar definities worden opgeslagen:
+
+- [in de docs map](https://github.com/MinBZK/Algoritmekader/blob/main/docs/overhetalgoritmekader/definities.md): dit is de woordenlijst die op de [website](https://minbzk.github.io/Algoritmekader/overhetalgoritmekader/definities/) te zien is. 
+- [in de includes map](https://github.com/MinBZK/Algoritmekader/blob/main/includes/begrippenlijst.md): dit is de woordenlijst die wordt gebruikt voor de mouse-overs op de website. 
+
+**Let op!** Mocht je dus een definitie willen toevoegen of aanpassen, dan moet je dit op 2 plekken aanpassen! 
