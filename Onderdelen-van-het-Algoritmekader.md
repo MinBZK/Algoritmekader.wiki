@@ -33,7 +33,7 @@ In het format voor een Vereiste (onderdeel van de bijlage Stijlgids bij het Reda
 Wanneer je een nieuwe vereiste toevoegt of een vereiste aanpast, komen bovenstaande onderdelen terug in de broncode van een vereiste, maar niet exáct in dezelfde volgorde.
 Alle _metadata_ van een vereiste, die ervoor zorgt dat de vereiste aan de juiste rol, fase, onderwerp en labels uit de AI-Verordening wordt gekoppeld, staat bijvoorbeeld bovenaan de broncode van een vereiste.
 
-De vereiste is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang `.md`.  Markdown is de manier van styling. Dit is goed leesbare code, waarbij tekst wordt opgemaakt met heel korte stukjes code zoals `**Bold tekst**` of `# Titel` en `## Subtitel`, zodat het geheel leesbaar blijft. Lees hier meer over opmaak in Markdown code. **(link volgt)**
+De vereiste is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang `.md`.  Markdown is de manier van styling. Dit is goed leesbare code, waarbij tekst wordt opgemaakt met heel korte stukjes code zoals `**Bold tekst**` of `# Titel` en `## Subtitel`, zodat het geheel leesbaar blijft. [Lees hier meer over opmaak in Markdown code.](https://www.markdownguide.org/basic-syntax/)
 
 Hieronder zie je de broncode van een vereiste, per onderdeel toegelicht. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een vereiste wordt toegevoegd of aangepast. Een **template** van een volledige vereiste in Markdown-format, kun je [hier vinden](https://github.com/MinBZK/Algoritmekader/tree/main/docs/templates/template-vereiste.md). Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuwe vereiste. 
 
@@ -94,8 +94,7 @@ In een vereiste zou dit er dus uit kunnen zien als:
 ~~~
 levenscyclus:
 - ontwerp
-- implementatie
-~~~
+- implementatie~~~
 
 ### Vereiste koppelen aan onderwerpen
 Op dezelfde manier als het koppelen aan fases uit de levenscyclus, koppel je een vereiste aan één of meerdere onderwerpen:
@@ -111,16 +110,13 @@ onderwerp:
 - privacy-en-gegevensbescherming
 - publieke-inkoop
 - technische-robuustheid-en-veiligheid
-- transparantie
-~~~
+- transparantie~~~
 
 In een vereiste ziet dat er bijvoorbeeld uit als:
 ~~~
 onderwerp:
 - governance
-- transparantie
-
-~~~
+- transparantie~~~
 
 ### Vereiste koppelen aan rollen
 En hetzelfde geldt voor de rollen:
@@ -130,14 +126,13 @@ rollen:
 - projectleider
 - jurist
 - ontwikkelaar
-- beleid-en-advies
-~~~
+- beleid-en-advies~~~
 
 In een uiteindelijke vereiste:
 ~~~
 rollen:
-- projectleider
-~~~
+- projectleider~~~
+
 
 ### Vereisten koppelen aan de labels van de beslishulp
 
