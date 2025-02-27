@@ -275,7 +275,7 @@ _Maatregelen_ zijn concrete adviezen, met acties en procedures die overheidsinst
 
 Maatregelen kunnen technisch, procedureel of organisatorisch van aard zijn en variëren in complexiteit en toepasbaarheid afhankelijk van het type algoritme en de organisatie of -gebruikscontext. Ze zijn ontworpen om flexibel te zijn, en aangepast te kunnen worden aan de specifieke behoeften en risico's van verschillende algoritmische toepassingen en verschillende organisaties.
 
-Hieronder lees je de broncode van een maatregel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een maatregel wordt toegevoegd of aangepast. De maatregel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een maatregel in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit  template als uitgangspunt gebruiken bij het maken van een nieuwe maatregel.
+Hieronder lees je de broncode van een maatregel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een maatregel wordt toegevoegd of aangepast. De maatregel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een maatregel in Markdown-format, kun je hier [hier vinden](https://github.com/MinBZK/Algoritmekader/tree/main/docs/templates/template-maatregel.md). Je kunt dit  template als uitgangspunt gebruiken bij het maken van een nieuwe maatregel.
 
 ## Onderdelen van een maatregel (voor de bezoeker)
 
@@ -408,7 +408,7 @@ _Hulpmiddelen_ zijn impact assessments, templates, toetsinsgskaders en andere re
 
 Hulpmiddelen kunnen variëren van eenvoudige documentatiesjablonen tot bestaande toetsingskaders en technische standaarden voor het ontwikkelen van algoritmes. Ze weerspiegelen de nieuwste inzichten en best practices die andere (overheids)organisaties al gebruiken.
 
-Hieronder lees je de broncode van een hulpmiddel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een hulpmiddel wordt toegevoegd of aangepast. Het hulpmiddel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een hulpmiddel in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuw hulpmiddel.
+Hieronder lees je de broncode van een hulpmiddel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een hulpmiddel wordt toegevoegd of aangepast. Het hulpmiddel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een hulpmiddel in Markdown-format, kun je [hier vinden](https://github.com/MinBZK/Algoritmekader/tree/main/docs/templates/template-hulpmiddel.md). Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuw hulpmiddel.
 
 ~~~
 broncode volgt
