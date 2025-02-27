@@ -53,7 +53,7 @@ title: Hier staat de titel, die in 1 zin de regel/wet/verplichting/gewenste situ
 ### id
 Op de regel eronder volgt het `id` van een vereiste. Dit is een uniek nummer, waarmee de vereiste gevonden kan worden, en naar verwezen kan worden. Let dus altijd goed op dat dit nummer uniek blijft. In dit `id` komt ook de wet terug die de bron vormde voor de vereiste, zoals `aia` voor AI-verordening, `avg` voor de AVG, etc. Tot slot wordt met het unieke nummer de volgorde van vereisten bepaald. Bínnen alle vereisten afkomstig uit bijvoorbeeld de AVG, geven we met het cijfer aan het einde van het `id` aan de hoeveelste vereiste dit is, bínnen het gehele lijstje.
 
-Van het id is het belangrijk om voor een vereiste dus te checken:
+Van het `id` is het belangrijk om voor een vereiste dus te checken:
 
 - begint het met `urn:nl:ak:ver`? (`ver` staat voor "vereiste")
 - klopt de code die de wet aanduidt? Bij twijfel, controleer de huidige vereisten op bestaande wetgeving. Voeg je een vereiste uit een nieuwe wet toe, die nog niet voorkam in het Algoritmekader, maak dan een nieuwe 3-letterige (unieke) code aan voor die wet.
