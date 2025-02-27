@@ -48,6 +48,16 @@ Navigeer vervolgens naar het bestand dat je wilt aanpassen. Als je het bestand n
 <img src="https://github.com/user-attachments/assets/9cd1f385-c0a1-4d80-b789-9bda37682fbc" width=75% height=75%>
 </p>
 
+> [!NOTE]  
+> Wil je een nieuw bestand aanmaken i.p.v. een bestaand bestand aanpassen? Navigeer dan naar de juiste map en klik bovenin op `Add file` en vervolgens op `Create new file`. Kies nu de juiste bestandsnaam zodat dit past in de structuur. Let hier op de volgende aspecten:
+> - bij maatregelen en vereisten bepaalt de bestandsnaam de volgorde van de maatregelen en de vereisten. Houd hier dus rekening mee.
+> - bestandsnamen mogen geen spaties bevatten. Gebruik daarom `-` als koppelteken.
+> - de extensie van het bestand moet zijn `.md`. Dat geeft aan het het een `markdown` bestand is (een type bestand voor platte tekstbestanden). 
+> 
+> <p align="center">
+> <img src="https://github.com/user-attachments/assets/d05a81eb-f4d3-45c5-a91f-824772726b9c" width=75% height=75%>
+> </p>
+
 ### Stap 5: Pas het bestand aan
 Klik rechtsboven op het potloodicoontje: <img width="70" alt="afbeelding" src="https://github.com/user-attachments/assets/2b58f5c2-38ca-4289-8d09-e96e2f73ffd7" />
 Je komt nu in de `edit-mode` van het betreffende bestand. Hier kan je een wijziging doen in de tekst. 
