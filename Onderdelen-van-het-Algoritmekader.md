@@ -136,9 +136,50 @@ rollen:
 - projectleider
 ~~~
 
-### Vereiste koppelen aan de AI-Verordening
-<!-- uitlegt volgt nog over deze labels: -->
-~~~
+### Vereisten koppelen aan de labels van de beslishulp
+
+Om vereisten te kunnen filteren op basis van de [beslishulp AI-verordening](https://ai-verordening-beslishulp.apps.digilab.network/), zijn vereisten gekoppeld aan de labels die horen bij de beslishulp. 
+Onderstaand een overzicht van alle mogelijke labels:
+
+`soort-toepassing`:
+- `ai-systeem`
+- `ai-systeem-voor-algemene-doeleinden`
+- `ai-model-voor-algemene-doeleinden`
+
+`risicogroep`:
+- `hoog-risico-ai-systeem`
+- `geen-hoog-risico-ai-systeem`
+- `uitzondering-van-toepassing`
+- `verboden-ai-systeem`
+
+`rol-ai-act`:
+- `aanbieder`
+- `gebruiksverantwoordelijke`
+- `importeur`
+- `distributeur`
+
+`systeemrisico`:
+- `systeemrisico`
+- `geen-systeemrisico`
+- `niet-van-toepassing`
+
+`transparantieverplichting`:
+- `transparantieverplichting`
+- `geen-transparantieverplichting`
+- `niet-van-toepassing`
+
+`open-source`: 
+- `open-source`
+- `geen-open-source`
+- `niet-van-toepassing`
+
+Bij iedere vereiste moeten de voor die vereiste relevante labels worden toegevoegd aan de metadata. Bijvoorbeeld, het label: `risicogroep`: `hoog-risico-ai-systeem` wordt alleen toegevoegd aan een vereiste wanneer dit een vereise is die geldt voor hoog-risico-AI-systemen. 
+
+Hierdoor is het mogelijk om op de pagina van [vereisten](https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/vereisten/) te filteren op basis van de beslishulp. Dat gebeurt op basis van combinatie van de verschillende labels.
+
+Voorbeeld:
+
+```
 soort-toepassing:
 - ai-systeem
 - ai-systeem-voor-algemene-doeleinden
@@ -155,9 +196,8 @@ open-source:
 - open-source
 - geen-open-source
 - niet-van-toepassing
-uitzondering: 
-- risicogroep-uitzondering-van-toepassing
-- ("soort-toepassing-ai-systeem-voor-algemene-doeleinden" || "soort-toepassing-ai-systeem") && "open-source-open-source" && "transparantieverplichting-geen-transparantieverplichting" && "risicogroep-geen-hoog-risico-ai-systeem"
+```
+
 ~~~
 
 ### Niet weghalen
