@@ -346,6 +346,35 @@ Dit werkt hetzelfde als bij vereisten. Zie [vereiste koppelen aan onderwerpen](h
 Dit werkt hetzelfde als bij vereisten. Zie [vereiste koppelen aan rollen](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#vereiste-koppelen-aan-rollen).
 
 ### Bronnen
+Bij maatregelen geven we bronnen mee in de metadata. Dit betreft alleen de bronnen uit:
+- [Toetsingskader van de Algemene Rekenkamer](https://www.rekenkamer.nl/onderwerpen/algoritmes/documenten/publicaties/2024/05/15/het-toetsingskader-aan-de-slag)
+- [Onderzoekskader van de Auditdienst Rijk](https://www.rijksoverheid.nl/documenten/rapporten/2023/07/11/onderzoekskader-algoritmes-adr-2023)
+
+Op basis van de informatie over deze bronnen in de metatdata, wordt er automatisch een mapping gemaakt tussen deze twee toetsingskaders en het Algoritmekader. We verwijzen als volgt naar deze bronnen (voorbeeld):
+```
+  ADR: 
+  - DM.7
+  - DM.9
+  - DM.19
+  ARK: 2.18
+```
+
+Achter `ADR` staan de maatregelen uit het onderzoekskader van de ADR die gerelateerd zijn aan deze maatregel. Indien het meedere maatregelen betreft, kan je deze opgeven door een opsomming. 
+Achter `ARK` staan de maatregelen uit het toetsingskader van de ARK die gerelateerd zijn aan deze maatregel. Indien het meedere maatregelen betreft, kan je deze opgeven door een opsomming. 
+
+Het script [analysis-maatregelen.py](https://github.com/MinBZK/Algoritmekader/blob/main/script/analysis-maatregelen.py) maakt een mapping hiervan, wat resulteert in de csv [relatie-ak-tot-toetsingskaders](https://github.com/MinBZK/Algoritmekader/blob/main/relatie-ak-tot-toetsingskaders.csv). Dit wordt automatisch geupdate bij iedere merge met main (indien er een wijziging is). 
+
+### Niet weghalen
+
+De volgende stukjes code blijven in elke maatregel staan, en hoef je niet aan te passen:
+
+<!-- het volgende kun je laten staan, dit is nodig voor de styling van de website -->
+hide:
+- navigation
+---
+
+<!-- Onderstaande comment met "tags" laten staan, dit is nodig voor het functioneren van de website -->
+<!-- tags -->
 
 
 ~~~
