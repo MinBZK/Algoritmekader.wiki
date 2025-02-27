@@ -76,3 +76,12 @@ Je kan deze lijst van taken dus zien als de backlog voor het Algoritmekader.
 
 Wanneer je een taak hebt afgehandeld, kan je het issue 'sluiten'.
 Als je een issue koppelt aan een pull-request, wordt het issue automatisch gesloten wanneer een pull-request wordt gemergd. 
+
+# Afhankelijkheden met andere producten
+
+Het Algoritmekader kent afhankelijkheden met andere producten. Dat betekent dat veranderingen in het AK effect kunnen hebben op andere producten. Dat gaat om:
+
+- de [beslishulp AI-verordening](https://ai-verordening-beslishulp.apps.digilab.network/)
+- de [Algoritme Management Toolkit](https://amt.prd.apps.digilab.network/)
+
+Hierdoor is het belangrijk door voldoende aandacht te besteden aan bijvoorbeeld de metadata van de vereisten en maatregelen. 
