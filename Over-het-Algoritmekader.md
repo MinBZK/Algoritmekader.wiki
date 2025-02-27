@@ -42,6 +42,11 @@ Het is belangrijk dat er bij **inhoudelijke** wijzigingen een nieuwe versienumme
 
 De versie die online staat op de [website](https://minbzk.github.io/Algoritmekader/) is altijd de versie die hoort bij het meest recente versienummer. 
 
+Let op! 
+
+- Je moet een nieuwe header maken
+- versienummers in de tekst aanpassen
+
 ## Hoe maak je een nieuwe release?
 Pas wanneer je een nieuwe release aanmaakt, worden aanpassingen die in de `main` branch zijn gedaan zichtbaar op de [website](https://minbzk.github.io/Algoritmekader/). Dit gebeurt door dit [script](https://github.com/MinBZK/Algoritmekader/blob/main/.github/workflows/main.yaml). Onderstaand staat beschreven hoe je een nieuwe release aanmaakt:
 
