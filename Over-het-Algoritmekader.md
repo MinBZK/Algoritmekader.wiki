@@ -19,7 +19,7 @@ De gebruikte versienummers van de verschillende softwarepackages zijn te vinden 
 
 - We maken gebruik van [markdown](https://www.markdownguide.org/) bestanden, te herkennen aan de extensie `.md`. Dit is een formaat voor platte tekstbestanden. Met behulp van [basis syntax](https://www.markdownguide.org/basic-syntax/) van markdown bestanden kan je eenvoudig de tekst opmaken: koppen toevoegen, tekst dikgedrukt maken, opsommingen maken, etc.  Daarnaast maken we gebruik van [material for mkdocs](https://squidfunk.github.io/mkdocs-material) waardoor er meer opties zijn voor vormgeving, zoals [aparte blokken voor opmerkingen](https://squidfunk.github.io/mkdocs-material/reference/admonitions/). 
 
-# Iinstellingen van de website
+# Instellingen van de website
 In het bestand [`mkdocs.yml`](https://github.com/MinBZK/Algoritmekader/blob/main/mkdocs.yml) worden instellingen van de website gespecifeerd. Hier vind je bijvoorbeeld de instellingen over:
 - de navigatie van de website (de tabs bovenin)
 - de sitenaam en beschrijviing van de site
