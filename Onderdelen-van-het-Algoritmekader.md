@@ -277,6 +277,77 @@ Maatregelen kunnen technisch, procedureel of organisatorisch van aard zijn en va
 
 Hieronder lees je de broncode van een maatregel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een maatregel wordt toegevoegd of aangepast. De maatregel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een maatregel in Markdown-format, kun je hier **(link volgt)** vinden. Je kunt dit  template als uitgangspunt gebruiken bij het maken van een nieuwe maatregel.
 
+## Onderdelen van een maatregel (voor de bezoeker)
+
+Een maatregel heeft de volgende onderdelen op de website:
+
+- Titel maatregel (De titel van de pagina)
+- Tags (Aan welke fases, rollen en onderwerpen is een maatregel gelinkt?)
+- Maatregel (De maatregel zelf: wat is het advies voor overheidsorganisaties?)
+- Toelichting (Meer uitleg over de maatregel)
+- Risico (Wat is het risico als deze maatregel niet wordt toegepast?)
+- Bijbehorende vereiste(n) (Wat is de bijbehorende vereiste?)
+- Bronnen (Welke bronnen zijn gebruikt? Bij een vereiste zijn dit in elk geval links naar de relevante wet- of regelgeving)
+- Voorbeelden (zijn er voorbeelden van organisaties die deze maatregel hebben toegepast?)
+
+## Onderdelen van een maatregel (voor degene die toevoegt of aanpast)
+Over het algemeen werken maatregelen op dezelfde manier als vereisten. Lees daarom eerst meer over [vereisten](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#onderdelen-van-een-vereiste-voor-degene-die-toevoegt-of-aanpast). 
+
+Maatregelen bevatten onderstaande onderdelen.
+
+### Titel
+
+Dit is de titel van de maatregel-pagina, en staat ook helemaal bovenaan op de pagina van een maatregel. Deze moet dus bondig zijn, en helder uitdrukken wat precies de regel of verplichting is:
+
+~~~
+title: Hier staat de titel, die in 1 zin de maatregel beschrijft.
+~~~
+
+### id
+
+Op de regel eronder volgt het id van een maatregel. Dit is een uniek nummer, waarmee de maatregel gevonden kan worden, en naar verwezen kan worden. Let dus altijd goed op dat dit nummer uniek blijft. 
+- Een id voor een maatregel heeft altijd de volgende structuur: `urn:nl:ak:mtr:xxx-yy`
+- de `xxx` geeft de belangrijkste fase van de levenscyclus voor deze maatregel aan. Over het algemeen geldt: wanneer moet je deze maatregel echt uitvoeren? Dit bepaalt mede de volgorde van de maatregel
+- de `yy` geeft het nummer van de maatregel aan. Dit bepaalt de volgorde van de maatregel. 
+- het id van een maatregel moet overeen komen met de bestandsnaam
+
+~~~
+id: urn:nl:ak:mtr:owp-03
+~~~
+
+### Toelichting
+Hier staat in enkele zinnen uitgelegd wat de regel inhoudt. Maximaal 40 woorden.
+
+### Maatregel koppelen aan een vereiste 
+Maatregelen dragen bij om te voldoen aan vereisten. Daarom kunnen we maatregelen koppelen aan vereisten. Dat doe je in de metadata van een vereiste.
+
+Bepaal aan welke vereiste je de maatregel wilt koppelen, en zoek de bestandsnaam van de betreffende vereiste. 
+Geef die bestandsnaam (let op! zonder de extensie `.md`) mee in de metadata:
+
+~~~
+vereiste: 
+- aia-00-verboden-AI-praktijken
+- aia-02-documentatie-beoordeling-niet-hoog-risico-ai
+- aia-03-risicobeheersysteem
+- bzk-01-algoritmeregister
+- avg-10-recht-op-niet-geautomatiseerde-besluitvorming
+~~~
+
+### Maatregel koppelen aan de levenscyclus
+
+Dit werkt hetzelfde als bij vereisten. Zie [vereiste koppelen aan de levenscyclus](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#vereiste-koppelen-aan-levenscyclus).
+
+### Maatregel koppelen aan onderwerpen
+
+Dit werkt hetzelfde als bij vereisten. Zie [vereiste koppelen aan onderwerpen](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#vereiste-koppelen-aan-onderwerpen).
+
+### Maatregel koppelen aan rollen
+
+Dit werkt hetzelfde als bij vereisten. Zie [vereiste koppelen aan rollen](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#vereiste-koppelen-aan-rollen).
+
+### Bronnen
+
+
 ~~~
 broncode volgt
 ~~~
