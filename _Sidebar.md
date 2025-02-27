@@ -8,6 +8,7 @@ Hier vind je instructies over de werking van het Algoritmekader.
   - [Bestandsindeling](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#bestandsindeling)
   - [Nieuwe versies / releases](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#nieuwe-versies--releases)
   - [Backlog / openstaande vragen en suggesties](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#backlog--openstaande-vragen-en-suggesties)
+  - [Afhankelijkheden met andere producten](https://github.com/MinBZK/Algoritmekader/wiki/Over-het-Algoritmekader#afhankelijkheden-met-andere-producten)
 
 - [Onderdelen van het Algoritmekader](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader):
 
