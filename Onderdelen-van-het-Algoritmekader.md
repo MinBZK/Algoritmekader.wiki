@@ -179,7 +179,7 @@ Hierdoor is het mogelijk om op de pagina van [vereisten](https://minbzk.github.i
 
 Voorbeeld:
 
-```
+~~~
 soort-toepassing:
 - ai-systeem
 - ai-systeem-voor-algemene-doeleinden
@@ -196,8 +196,6 @@ open-source:
 - open-source
 - geen-open-source
 - niet-van-toepassing
-```
-
 ~~~
 
 ### Niet weghalen
