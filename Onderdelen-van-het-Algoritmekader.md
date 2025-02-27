@@ -352,6 +352,7 @@ Bij maatregelen geven we bronnen mee in de metadata. Dit betreft alleen de bronn
 
 Op basis van de informatie over deze bronnen in de metatdata, wordt er automatisch een mapping gemaakt tussen deze twee toetsingskaders en het Algoritmekader. We verwijzen als volgt naar deze bronnen (voorbeeld):
 ```
+sources:
   ADR: 
   - DM.7
   - DM.9
@@ -376,6 +377,30 @@ hide:
 <!-- Onderstaande comment met "tags" laten staan, dit is nodig voor het functioneren van de website -->
 <!-- tags -->
 
+### Bijbehorende vereiste(n)
+Onderstaand stuk tekst moet je laten staan. Dit zorgt er voor dat er een lijst van vereisten wordt gegenereerd op basis van de [metadata uit deze maatregel](https://github.com/MinBZK/Algoritmekader/wiki/Onderdelen-van-het-Algoritmekader#maatregel-koppelen-aan-een-vereiste). 
+
+```
+<!-- Hier volgt een lijst met vereisten op basis van de in de metadata ingevulde vereiste -->
+
+<!-- Let op! onderstaande regel met 'list_vereisten_on_maatregelen_page' niet weghalen! Deze maakt automatisch een lijst van bijbehorende verseisten op basis van de metadata  -->
+??? expander "Bekijk alle vereisten"
+    <!-- list_vereisten_on_maatregelen_page -->
+
+```
+
+Het deel van de tekst `??? expander "Bekijk alle vereisten"` zorgt dat dit een uitklapbaar veld is. 
+
+### Voorbeelden
+
+Gebruik voor voorbeelden de volgende opmaak:
+
+```
+!!! example "Titel"
+
+    Hier beschrijf je het voorbeeld.
+
+```
 
 ~~~
 broncode volgt
