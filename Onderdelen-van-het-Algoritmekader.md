@@ -35,7 +35,7 @@ Alle _metadata_ van een vereiste, die ervoor zorgt dat de vereiste aan de juiste
 
 De vereiste is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang `.md`.  Markdown is de manier van styling. Dit is goed leesbare code, waarbij tekst wordt opgemaakt met heel korte stukjes code zoals `**Bold tekst**` of `# Titel` en `## Subtitel`, zodat het geheel leesbaar blijft. [Lees hier meer over opmaak in Markdown code.](https://www.markdownguide.org/basic-syntax/)
 
-Hieronder zie je de broncode van een vereiste, per onderdeel toegelicht. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een vereiste wordt toegevoegd of aangepast. Een **template** van een volledige vereiste in Markdown-format, kun je [hier vinden](https://github.com/MinBZK/Algoritmekader/tree/main/docs/templates/template-vereiste.md). Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuwe vereiste. 
+Hieronder zie je de broncode van een vereiste, per onderdeel toegelicht. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een vereiste wordt toegevoegd of aangepast. Een **template** van een volledige vereiste in Markdown-format, kun je [hier vinden](https://github.com/MinBZK/Algoritmekader/blob/main/templates/template-vereiste.md). Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuwe vereiste. 
 
 Je kunt bovendien in de GitHub `repository` in de map <a href="https://github.com/MinBZK/Algoritmekader/tree/main/docs/voldoen-aan-wetten-en-regels/vereisten/" target="_blank">docs/voldoen-aan-wetten-en-regels/vereisten/</a> altijd even kijken in de broncode van bestaande vereisten en dat vergelijken met wat je op de website van het Algoritmekader ziet, om te snappen wat er precies gebeurt bij de vertaling van broncode naar website!
 
@@ -275,7 +275,7 @@ _Maatregelen_ zijn concrete adviezen, met acties en procedures die overheidsinst
 
 Maatregelen kunnen technisch, procedureel of organisatorisch van aard zijn en variëren in complexiteit en toepasbaarheid afhankelijk van het type algoritme en de organisatie of -gebruikscontext. Ze zijn ontworpen om flexibel te zijn, en aangepast te kunnen worden aan de specifieke behoeften en risico's van verschillende algoritmische toepassingen en verschillende organisaties.
 
-Hieronder lees je de broncode van een maatregel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een maatregel wordt toegevoegd of aangepast. De maatregel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een maatregel in Markdown-format, kun je hier [hier vinden](https://github.com/MinBZK/Algoritmekader/tree/main/docs/templates/template-maatregel.md). Je kunt dit  template als uitgangspunt gebruiken bij het maken van een nieuwe maatregel.
+Hieronder lees je de broncode van een maatregel. Daarin staat uitgelegd waar aanpassingen gedaan moeten of kunnen worden wanneer een maatregel wordt toegevoegd of aangepast. De maatregel is altijd een _Markdown_-bestand, dus eindigend in de bestandsuitgang _.md_. Een template van een maatregel in Markdown-format, kun je hier [hier vinden](https://github.com/MinBZK/Algoritmekader/blob/main/templates/template-maatregel.md). Je kunt dit template als uitgangspunt gebruiken bij het maken van een nieuwe maatregel.
 
 ## Onderdelen van een maatregel (voor de bezoeker)
 
